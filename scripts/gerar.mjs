@@ -10,7 +10,7 @@ mkdirSync(SAIDA, { recursive: true });
 const DA_ACTION = new Set(['stats.svg', 'langs.svg', 'heatmap.svg', 'heatmap-3d.svg']);
 for (const f of readdirSync(SAIDA)) if (f.endsWith('.svg') && !DA_ACTION.has(f)) rmSync(join(SAIDA, f));
 
-const PUBLICADO = { bit: false, harness: false };
+const PUBLICADO = { bit: true, harness: false };
 
 const CSS_3D ='.sobe{animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}@keyframes sobe{from{opacity:0;transform:translateY(-34px)}to{opacity:1;transform:none}}'
   + '.fluxo{animation:fluxo 1s linear infinite}@keyframes fluxo{to{stroke-dashoffset:-24}}';
