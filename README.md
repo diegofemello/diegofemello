@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/diegofemello/"><img src="https://img.shields.io/badge/LINKEDIN-0e151b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a> <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-38bdf8?style=for-the-badge&logo=readdotcv&logoColor=080c10" alt="Baixar currículo em PDF" /></a> <a href="mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/E-MAIL-0e151b?style=for-the-badge&logo=microsoftoutlook&logoColor=f0915f" alt="E-mail" /></a>
+<a href="https://www.linkedin.com/in/diegofemello/"><img src="https://img.shields.io/badge/LINKEDIN-0e151b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a> <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-38bdf8?style=for-the-badge&logo=readdotcv&logoColor=080c10" alt="Baixar currículo em PDF" /></a> <a href="https://github.com/diegofemello/bit"><img src="https://img.shields.io/badge/BIT-0e151b?style=for-the-badge&logo=github&logoColor=facc15" alt="Estudo de caso do Bit" /></a> <a href="mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/E-MAIL-0e151b?style=for-the-badge&logo=microsoftoutlook&logoColor=f0915f" alt="E-mail" /></a>
 
 </div>
 
@@ -26,13 +26,13 @@
 ## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
 
 <p align="center">
-  <img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits." />
+  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits." /></a>
 </p>
 <p align="center">
-  <img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA." />
+  <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA." /></a>
 </p>
 <p align="center">
-  <img src="profile/bit-sugestoes.svg" width="100%" alt="Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025." />
+  <a href="https://github.com/diegofemello/bit"><img src="profile/bit-sugestoes.svg" width="100%" alt="Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025." /></a>
 </p>
 <p align="center">
   <img src="profile/projects-duo.svg" width="100%" alt="Harness de IA: O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam. | Design System Firjan: Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
