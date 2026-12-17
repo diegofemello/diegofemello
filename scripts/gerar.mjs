@@ -218,7 +218,7 @@ function bit() {
     + txt(p + 58, y, 'Bit', { tam: 34, peso: 800 })
     + txt(p + 118, y - 2, 'comunidade no WhatsApp + PWA de jogos', { tam: 16, cor: C.suave });
   y += 34;
-  const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord e pela Alexa.', W - p * 2, 15);
+  const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 6;
   const numeros = [['1 milhão', 'lançamentos na economia'], ['320 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['63', 'grupos'], ['6 mil', 'commits']];
@@ -242,7 +242,7 @@ function bit() {
   y += eng.altura + 26;
   corpo += txt(p, y, 'STACK', { tam: 11, cor: C.suave, mono: true, peso: 700, ls: 2 });
   y += 12;
-  const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Alexa', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
+  const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
   corpo += st.svg + (PUBLICADO.bit ? txt(W - p, y + 17, 'estudo de caso →', { tam: 14, cor: C.ouro, peso: 700, ancora: 'end' }) : '');
   const h = y + st.altura + 30;
   return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
