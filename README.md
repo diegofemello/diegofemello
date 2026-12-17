@@ -1,44 +1,104 @@
 <div align="center">
-  <a href="https://github.com/diegofemello">
 
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=diegofemello&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=diegofemello&layout=compact&langs_count=7&theme=dark"/>
-</div>
-  
+<img src="profile/header.svg" width="100%" alt="Diego Mello, Tech Lead na Firjan e desenvolvedor full stack .NET e Angular" />
 
-  
-<div style="display: inline_block" align="center"><br>
-  <img align="center" alt="Diego-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Diego-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Diego-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Diego-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Diego-R" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/r/r-original.svg">
-  <img align="center" alt="Diego-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Diego-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Diego-Azure" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/azure/azure-original.svg">
-  <img align="center" alt="Diego-AWS1" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/amazonwebservices/amazonwebservices-original.svg">
-  <img align="center" alt="Diego-Docker1" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/docker/docker-plain.svg">
-  <img align="center" alt="Diego-MYSQL2" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/mysql/mysql-original.svg">
-  
-  <img align="center" alt="Diego-PG2" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Diego-THREE" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/threejs/threejs-original-wordmark.svg">
-  <img align="center" alt="Diego-Unity" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/unity/unity-original.svg">
-  
-  
-  
-</div>
-  
-  
-  
-  ##
- 
-<div>
-  <a href = "mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/diegofemello" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
+<br/>
+
+<a href="https://www.linkedin.com/in/diegofemello/"><img src="https://img.shields.io/badge/LINKEDIN-0e151b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a> <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-38bdf8?style=for-the-badge&logo=readdotcv&logoColor=080c10" alt="Baixar currículo em PDF" /></a> <a href="mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/E-MAIL-0e151b?style=for-the-badge&logo=microsoftoutlook&logoColor=f0915f" alt="E-mail" /></a>
+
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/diegofemello/diegofemello/blob/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/diegofemello/diegofemello/blob/output/github-snake.svg" />
-  <img alt="github-snake" src="https://github.com/diegofemello/diegofemello/blob/output/github-snake.svg" />
-</picture>
+## <img src="profile/title-about.svg" width="100%" alt="01 / SOBRE" />
+
+<p align="center">
+  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan. AGORA: Tech Lead e dev full stack na Firjan, desde 2021. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e review de PR com Claude. NAS HORAS VAGAS: O Bit: comunidade no WhatsApp com PWA de jogos." />
+</p>
+
+## <img src="profile/title-wins.svg" width="100%" alt="02 / TRAJETÓRIA" />
+
+<p align="center">
+  <img src="profile/wins.svg" width="100%" alt="Trajetória: 2015 Infraestrutura, 2018 Graduação em ADS, 2021 Firjan, 2021 Pós em Cloud, 2022 Nasce o Bit, 2023 MBA em Data Science, 2024 Site do Bit" />
+</p>
+<p align="center">
+  <img src="profile/certs.svg" width="100%" alt="Certificações: Azure Fundamentals, ITIL 4 Foundation, Scrum Foundation Professional, Claude 101, Web Designer Developer" />
+</p>
+
+## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
+
+<p align="center">
+  <img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits." />
+</p>
+<p align="center">
+  <img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA." />
+</p>
+<p align="center">
+  <img src="profile/bit-sugestoes.svg" width="100%" alt="Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025." />
+</p>
+<p align="center">
+  <img src="profile/projects-duo.svg" width="100%" alt="Harness de IA: O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam. | Design System Firjan: Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
+</p>
+
+
+## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
+
+<p align="center">
+  <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento Avançado: Faço parte do núcleo que define as diretrizes de arquitetura, design, qualidade e segurança dos sistemas da Firjan, com code review e padrões para os times. | Review de PR com Claude: O Claude revisa os pull requests da Firjan, e o time passou a trabalhar com harness de IA." />
+</p>
+<p align="center">
+  <img src="profile/firjan-b.svg" width="100%" alt="Mapa de aplicações: Todas as aplicações de TI da Firjan e suas integrações, com observabilidade e conformidade checada na esteira. | SGTI: Sistema de gestão de tecnologia da área de Inovação e Tecnologia da Firjan." />
+</p>
+<p align="center">
+  <img src="profile/firjan-c.svg" width="100%" alt="Esteiras e infraestrutura: Build, teste e deploy no Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS. | Sistemas corporativos: APIs em Node e .NET 8 com front-ends Angular e Ionic, como o sistema de comunicação e eventos e o portal de sorteios." />
+</p>
+
+<p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
+
+## <img src="profile/title-stack.svg" width="100%" alt="05 / TECNOLOGIAS" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,ts,js,angular,ionic,py,r,mongodb,postgres,mysql,redis,rabbitmq,azure,aws,docker,kubernetes,terraform,githubactions,git,linux,figma&theme=dark&perline=12" alt="Node.js, NestJS, .NET, C#, TypeScript, JavaScript, Angular, Ionic, Python, R, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Azure, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux e Figma" />
+</p>
+
+◆ **BACKEND**<br>
+<kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>.NET 8</kbd> <kbd>C#</kbd> <kbd>ASP.NET Core</kbd> <kbd>APIs REST</kbd> <kbd>microsserviços</kbd> <kbd>RabbitMQ</kbd> <kbd>JWT / OAuth2</kbd>
+
+◆ **FRONT-END**<br>
+<kbd>Angular</kbd> <kbd>TypeScript</kbd> <kbd>Ionic</kbd> <kbd>RxJS</kbd> <kbd>PWA</kbd> <kbd>Web Components</kbd> <kbd>Storybook</kbd> <kbd>SCSS</kbd>
+
+◆ **CLOUD E DEVOPS**<br>
+<kbd>Azure</kbd> <kbd>Azure DevOps</kbd> <kbd>AKS / Kubernetes</kbd> <kbd>Docker</kbd> <kbd>Terraform</kbd> <kbd>Drupal</kbd> <kbd>GitHub Actions</kbd> <kbd>Application Insights</kbd>
+
+◆ **DADOS**<br>
+<kbd>MongoDB</kbd> <kbd>Cosmos DB</kbd> <kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>Redis</kbd> <kbd>Python</kbd> <kbd>R</kbd>
+
+◆ **IA**<br>
+<kbd>Claude</kbd> <kbd>Claude Code</kbd> <kbd>agentes</kbd> <kbd>MCP</kbd> <kbd>OCR</kbd>
+
+## <img src="profile/title-stats.svg" width="100%" alt="06 / ATIVIDADE" />
+
+<p align="center">
+  <img src="profile/stats.svg" width="100%" alt="Estatísticas do GitHub, contando os repositórios privados" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="100%" alt="Contribuições do último ano em 3D: a altura de cada coluna é o número de contribuições do dia" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="100%" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="100%" alt="Contribuições no último ano" />
+</p>
+
+## <img src="profile/title-contact.svg" width="100%" alt="07 / CONTATO" />
+
+<div align="center">
+
+<p><em>Aberto a conversas sobre arquitetura, .NET, Angular e IA aplicada.</em></p>
+
+<a href="https://www.linkedin.com/in/diegofemello/">LinkedIn</a> · <a href="mailto:diegofemello@hotmail.com">E-mail</a> · <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf">Currículo (PDF)</a> · <a href="https://github.com/diegofemello?tab=repositories">Repositórios</a>
+
+<br/><br/>
+
+<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
+
+</div>
