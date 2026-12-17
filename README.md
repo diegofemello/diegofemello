@@ -37,7 +37,7 @@
 <p align="center">
   <img src="profile/projects-duo.svg" width="100%" alt="Harness de IA: O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam. | Design System Firjan: Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
 </p>
-
+<p align="center"><sub><a href="https://github.com/diegofemello/harness-claude">Harness de IA: ver o repositório →</a></sub></p>
 
 ## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
 
