@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { C, W, largura, numero, txt, svg, moldura, cantos, atraso } from './tema.mjs';
 import { iso } from './tres-d.mjs';
+import { paraJsonDeContribuicoes } from './contribuicoes.mjs';
 
 const SAIDA = join(dirname(fileURLToPath(import.meta.url)), '..', 'profile');
 mkdirSync(SAIDA, { recursive: true });
@@ -206,6 +207,7 @@ function mapa3d() {
     '.sobe{animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}@keyframes sobe{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:none}}');
 }
 
+writeFileSync(join(SAIDA, 'contribuicoes.json'), `${JSON.stringify(paraJsonDeContribuicoes(cal.weeks, new Date()), null, 2)}\n`);
 writeFileSync(join(SAIDA, 'stats.svg'), cartaoStats());
 writeFileSync(join(SAIDA, 'langs.svg'), cartaoLinguagens());
 writeFileSync(join(SAIDA, 'heatmap.svg'), mapa());

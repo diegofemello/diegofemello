@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/langs.svg profile/heatmap.svg profile/heatmap-3d.svg
+          git add profile/stats.svg profile/langs.svg profile/heatmap.svg profile/heatmap-3d.svg profile/contribuicoes.json
           git diff --cached --quiet || git commit -m "estatísticas: atualização diária"
           git push
