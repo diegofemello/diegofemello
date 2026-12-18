@@ -221,7 +221,7 @@ function bit() {
   const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 6;
-  const numeros = [['1 milhão', 'lançamentos na economia'], ['320 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['63', 'grupos'], ['6 mil', 'commits']];
+  const numeros = [['1 milhão', 'lançamentos na economia'], ['320 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
   const gap = 10;
   const wn = (W - p * 2 - gap * 5) / 6;
   numeros.forEach(([n, r], i) => {
@@ -245,13 +245,13 @@ function bit() {
   const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
   corpo += st.svg + (PUBLICADO.bit ? txt(W - p, y + 17, 'estudo de caso →', { tam: 14, cor: C.ouro, peso: 700, ancora: 'end' }) : '');
   const h = y + st.altura + 30;
-  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
+  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
 }
 
 function arquitetura() {
   const h = 520;
   const blocos = {
-    whatsapp: { x: 0, y: 0, w: 2, d: 2, h: 1.2, cor: C.menta, nome: 'WhatsApp', sub: '63 grupos' },
+    whatsapp: { x: 0, y: 0, w: 2, d: 2, h: 1.2, cor: C.menta, nome: 'WhatsApp', sub: '49 grupos' },
     discord: { x: 0, y: 4.2, w: 2, d: 2, h: 1.2, cor: C.violeta, nome: 'Discord', sub: 'servidor' },
     gateway: { x: 5.2, y: 2.1, w: 2, d: 2, h: 1.9, cor: C.ceu, nome: 'gateway', sub: 'NestJS · sessões' },
     rabbit: { x: 9, y: 2.1, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
