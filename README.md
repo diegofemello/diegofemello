@@ -26,7 +26,7 @@
 ## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
 
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 63 grupos, 6 mil commits." /></a>
+  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA." /></a>
