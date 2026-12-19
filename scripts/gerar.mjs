@@ -254,7 +254,7 @@ function arquitetura() {
     whatsapp: { x: 0, y: 0, w: 2, d: 2, h: 1.2, cor: C.menta, nome: 'WhatsApp', sub: '49 grupos' },
     discord: { x: 0, y: 4.2, w: 2, d: 2, h: 1.2, cor: C.violeta, nome: 'Discord', sub: 'servidor' },
     gateway: { x: 5.2, y: 2.1, w: 2, d: 2, h: 1.9, cor: C.ceu, nome: 'gateway', sub: 'NestJS · sessões' },
-    rabbit: { x: 7.6, y: -1.8, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
+    rabbit: { x: 3.9, y: -3.1, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
     api: { x: 13.2, y: 1.9, w: 2.4, d: 2.4, h: 2.6, cor: C.violeta, nome: 'API', sub: '367 comandos' },
     mongo: { x: 13.4, y: 6.6, w: 2, d: 2, h: 1.1, cor: C.menta, nome: 'MongoDB', sub: '3 bancos' },
     media: { x: 13.4, y: -3.6, w: 2, d: 2, h: 1.4, cor: C.rosa, nome: 'media', sub: 'imagens em canvas' },
