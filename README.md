@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/diegofemello/"><img src="https://img.shields.io/badge/LINKEDIN-0e151b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a> <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-38bdf8?style=for-the-badge&logo=readdotcv&logoColor=080c10" alt="Baixar currículo em PDF" /></a> <a href="https://github.com/diegofemello/bit"><img src="https://img.shields.io/badge/BIT-0e151b?style=for-the-badge&logo=github&logoColor=facc15" alt="Estudo de caso do Bit" /></a> <a href="mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/E-MAIL-0e151b?style=for-the-badge&logo=microsoftoutlook&logoColor=f0915f" alt="E-mail" /></a>
+<a href="https://diegomello.me"><img src="https://img.shields.io/badge/DIEGOMELLO.ME-0e151b?style=for-the-badge&logo=astro&logoColor=38bdf8" alt="Portfólio em diegomello.me" /></a> <a href="https://www.linkedin.com/in/diegofemello/"><img src="https://img.shields.io/badge/LINKEDIN-0e151b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a> <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURR%C3%8DCULO-38bdf8?style=for-the-badge&logo=readdotcv&logoColor=080c10" alt="Baixar currículo em PDF" /></a> <a href="https://github.com/diegofemello/bit"><img src="https://img.shields.io/badge/BIT-0e151b?style=for-the-badge&logo=github&logoColor=facc15" alt="Estudo de caso do Bit" /></a> <a href="mailto:diegofemello@hotmail.com"><img src="https://img.shields.io/badge/E-MAIL-0e151b?style=for-the-badge&logo=microsoftoutlook&logoColor=f0915f" alt="E-mail" /></a>
 
 </div>
 
@@ -95,7 +95,7 @@
 
 <p><em>Aberto a conversas sobre arquitetura, .NET, Angular e IA aplicada.</em></p>
 
-<a href="https://www.linkedin.com/in/diegofemello/">LinkedIn</a> · <a href="mailto:diegofemello@hotmail.com">E-mail</a> · <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf">Currículo (PDF)</a> · <a href="https://github.com/diegofemello?tab=repositories">Repositórios</a>
+<a href="https://diegomello.me">diegomello.me</a> · <a href="https://www.linkedin.com/in/diegofemello/">LinkedIn</a> · <a href="mailto:diegofemello@hotmail.com">E-mail</a> · <a href="https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf">Currículo (PDF)</a> · <a href="https://github.com/diegofemello?tab=repositories">Repositórios</a>
 
 <br/><br/>
 

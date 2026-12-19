@@ -429,6 +429,7 @@ pecas['projects-duo'] = dupla(par(DESTAQUES.harness, DESTAQUES.ds));
 for (const [nome, conteudo] of Object.entries(pecas)) writeFileSync(join(SAIDA, `${nome}.svg`), conteudo);
 
 const LINKS = {
+  site: 'https://diegomello.me',
   linkedin: 'https://www.linkedin.com/in/diegofemello/',
   curriculo: 'https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf',
   bit: 'https://github.com/diegofemello/bit',
@@ -446,7 +447,7 @@ ${img('header', '100%')}
 
 <br/>
 
-${badge('LINKEDIN', '0e151b', 'linkedin', '38bdf8', LINKS.linkedin, 'LinkedIn')} ${badge('BAIXAR CURRÍCULO', '38bdf8', 'readdotcv', '080c10', LINKS.curriculo, 'Baixar currículo em PDF')}${PUBLICADO.bit ? ` ${badge('BIT', '0e151b', 'github', 'facc15', LINKS.bit, 'Estudo de caso do Bit')}` : ''} ${badge('E-MAIL', '0e151b', 'microsoftoutlook', 'f0915f', LINKS.email, 'E-mail')}
+${badge('DIEGOMELLO.ME', '0e151b', 'astro', '38bdf8', LINKS.site, 'Portfólio em diegomello.me')} ${badge('LINKEDIN', '0e151b', 'linkedin', '38bdf8', LINKS.linkedin, 'LinkedIn')} ${badge('BAIXAR CURRÍCULO', '38bdf8', 'readdotcv', '080c10', LINKS.curriculo, 'Baixar currículo em PDF')}${PUBLICADO.bit ? ` ${badge('BIT', '0e151b', 'github', 'facc15', LINKS.bit, 'Estudo de caso do Bit')}` : ''} ${badge('E-MAIL', '0e151b', 'microsoftoutlook', 'f0915f', LINKS.email, 'E-mail')}
 
 </div>
 
@@ -529,7 +530,7 @@ ${['a', 'b', 'c'].map((s) => `<p align="center">\n  ${img(`firjan-${s}`)}\n</p>`
 
 <p><em>Aberto a conversas sobre arquitetura, .NET, Angular e IA aplicada.</em></p>
 
-<a href="${LINKS.linkedin}">LinkedIn</a> · <a href="${LINKS.email}">E-mail</a> · <a href="${LINKS.curriculo}">Currículo (PDF)</a> · <a href="https://github.com/diegofemello?tab=repositories">Repositórios</a>
+<a href="${LINKS.site}">diegomello.me</a> · <a href="${LINKS.linkedin}">LinkedIn</a> · <a href="${LINKS.email}">E-mail</a> · <a href="${LINKS.curriculo}">Currículo (PDF)</a> · <a href="https://github.com/diegofemello?tab=repositories">Repositórios</a>
 
 <br/><br/>
 
