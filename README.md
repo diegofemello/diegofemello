@@ -26,10 +26,10 @@
 ## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
 
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits." /></a>
+  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA." /></a>
+  <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, que entrega cada mensagem direto à API NestJS. A API usa MongoDB, pede imagens ao serviço de media, atualiza o PWA ao vivo e manda as respostas de volta ao gateway por filas do RabbitMQ." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/diegofemello/bit"><img src="profile/bit-sugestoes.svg" width="100%" alt="Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025." /></a>

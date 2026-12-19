@@ -221,7 +221,7 @@ function bit() {
   const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 6;
-  const numeros = [['1 milhão', 'lançamentos na economia'], ['320 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
+  const numeros = [['1 milhão', 'lançamentos na economia'], ['324 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
   const gap = 10;
   const wn = (W - p * 2 - gap * 5) / 6;
   numeros.forEach(([n, r], i) => {
@@ -245,7 +245,7 @@ function bit() {
   const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
   corpo += st.svg + (PUBLICADO.bit ? txt(W - p, y + 17, 'estudo de caso →', { tam: 14, cor: C.ouro, peso: 700, ancora: 'end' }) : '');
   const h = y + st.altura + 30;
-  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 320 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
+  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
 }
 
 function arquitetura() {
@@ -254,23 +254,23 @@ function arquitetura() {
     whatsapp: { x: 0, y: 0, w: 2, d: 2, h: 1.2, cor: C.menta, nome: 'WhatsApp', sub: '49 grupos' },
     discord: { x: 0, y: 4.2, w: 2, d: 2, h: 1.2, cor: C.violeta, nome: 'Discord', sub: 'servidor' },
     gateway: { x: 5.2, y: 2.1, w: 2, d: 2, h: 1.9, cor: C.ceu, nome: 'gateway', sub: 'NestJS · sessões' },
-    rabbit: { x: 9, y: 2.1, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
+    rabbit: { x: 7.6, y: -1.8, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
     api: { x: 13.2, y: 1.9, w: 2.4, d: 2.4, h: 2.6, cor: C.violeta, nome: 'API', sub: '367 comandos' },
     mongo: { x: 13.4, y: 6.6, w: 2, d: 2, h: 1.1, cor: C.menta, nome: 'MongoDB', sub: '3 bancos' },
     media: { x: 13.4, y: -3.6, w: 2, d: 2, h: 1.4, cor: C.rosa, nome: 'media', sub: 'imagens em canvas' },
     pwa: { x: 18.6, y: 2.6, w: 1.2, d: 1.6, h: 3.2, cor: C.ouro, nome: 'PWA', sub: 'Angular + Ionic' },
   };
   const cabos = [
-    ['whatsapp', 'gateway', C.menta], ['discord', 'gateway', C.violeta], ['gateway', 'rabbit', C.ceu],
-    ['rabbit', 'api', C.argila], ['api', 'mongo', C.menta], ['api', 'media', C.rosa], ['api', 'pwa', C.ouro],
+    ['whatsapp', 'gateway', C.menta], ['discord', 'gateway', C.violeta], ['gateway', 'api', C.ceu],
+    ['api', 'rabbit', C.argila], ['rabbit', 'gateway', C.argila], ['api', 'mongo', C.menta], ['api', 'media', C.rosa], ['api', 'pwa', C.ouro],
   ];
   const cena = cenaArquitetura({ area: { x: 30, y: 96, w: W - 60, h: h - 120 }, blocos, cabos });
   const corpo = moldura(W, h, C.ceu, { brilho: 'br' }) + cantos(W, h)
     + txt(36, 40, 'BIT · ARQUITETURA', { tam: 11, cor: C.ceu, mono: true, peso: 700, ls: 2.5 })
-    + txt(36, 66, 'Cada mensagem do grupo vira um evento na fila', { tam: 18, peso: 700 })
-    + txt(36, 88, 'e volta como resposta do bot ou atualização ao vivo no site.', { tam: 14, cor: C.corpo })
+    + txt(36, 66, 'A mensagem vai do gateway à API', { tam: 18, peso: 700 })
+    + txt(36, 88, 'e a resposta volta pela fila do RabbitMQ até o grupo, ou ao vivo no site.', { tam: 14, cor: C.corpo })
     + `<defs><clipPath id="cena"><rect x="1" y="1" width="${W - 2}" height="${h - 2}" rx="12"/></clipPath></defs><g clip-path="url(#cena)">${cena}</g>`;
-  return svg(W, h, 'Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, passam pelo RabbitMQ até a API NestJS, que usa MongoDB, gera imagens no serviço de media e atualiza o PWA.', corpo, CSS_3D);
+  return svg(W, h, 'Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, que entrega cada mensagem direto à API NestJS. A API usa MongoDB, pede imagens ao serviço de media, atualiza o PWA ao vivo e manda as respostas de volta ao gateway por filas do RabbitMQ.', corpo, CSS_3D);
 }
 
 function sugestoes() {
