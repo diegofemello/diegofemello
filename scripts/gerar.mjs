@@ -108,15 +108,16 @@ function titulo(num, comando, rotulo, cor) {
 }
 
 function sobre() {
-  const h = 420;
+  const h = 452;
   const intro = quebrar('Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan.', 540, 18);
   const itens = [
     ['AGORA', C.ceu, 'Tech Lead e dev full stack na Firjan, desde 2021'],
     ['CONSTRÓI', C.violeta, 'Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic'],
     ['ENTREGA', C.menta, 'Esteiras no Azure DevOps, Terraform e Kubernetes no AKS'],
     ['CRIOU', C.rosa, 'O design system da Firjan, do Figma ao Storybook'],
-    ['IA', C.argila, 'Agentes, servidores MCP e review de PR com Claude'],
+    ['IA', C.argila, 'Agentes, servidores MCP e harness de IA com Claude'],
     ['NAS HORAS VAGAS', C.ouro, 'O Bit: comunidade no WhatsApp com PWA de jogos'],
+    ['SITE', C.ceu, 'diegomello.me, portfólio em 3D com chat de IA'],
   ];
   let corpo = moldura(W, h, C.ceu, { brilho: 'tl', faixa: false }) + cantos(W, h)
     + linhas(intro, 40, 56, 28, { tam: 18 })
@@ -221,7 +222,7 @@ function bit() {
   const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 6;
-  const numeros = [['1 milhão', 'lançamentos na economia'], ['324 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['367', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
+  const numeros = [['1 milhão', 'lançamentos na economia'], ['324 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['410', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
   const gap = 10;
   const wn = (W - p * 2 - gap * 5) / 6;
   numeros.forEach(([n, r], i) => {
@@ -245,7 +246,43 @@ function bit() {
   const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
   corpo += st.svg + (PUBLICADO.bit ? txt(W - p, y + 17, 'estudo de caso →', { tam: 14, cor: C.ouro, peso: 700, ancora: 'end' }) : '');
   const h = y + st.altura + 30;
-  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
+  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 410 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
+}
+
+function site() {
+  const p = 36;
+  const cor = C.ceu;
+  let y = 40;
+  let corpo = txt(p, y, 'PORTFÓLIO · NO AR · PT E EN', { tam: 11, cor, mono: true, peso: 700, ls: 2.5 });
+  const sel = pilula(W - p - 150, y - 16, 'CÓDIGO PÚBLICO', C.suave, 10.5);
+  corpo += sel.svg;
+  y += 46;
+  corpo += txt(p, y, 'diegomello.me', { tam: 34, peso: 800 })
+    + txt(p + 232, y - 2, 'portfólio em 3D com chat de IA', { tam: 16, cor: C.suave });
+  y += 34;
+  const desc = quebrar('Site interativo feito em Astro, Three.js e TypeScript. Cada capítulo (Bit, harness, Firjan e trajetória) vira uma cena 3D na rolagem, com paradas, um mergulho da órbita até o Rio à noite e uma sala com objetos clicáveis.', W - p * 2, 15);
+  corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
+  y += desc.length * 23 + 4;
+  const chat = quebrar('O chat "pergunte sobre a minha carreira" responde com Claude, pela API em NestJS do Bit, com limite por IP, cota diária, teto de gasto e guarda de saída.', W - p * 2, 15);
+  corpo += linhas(chat, p, y, 23, { tam: 15, cor: C.corpo });
+  y += chat.length * 23 + 8;
+  const numeros = [['≤ 100 KB', 'primeira tela, checado no build'], ['≤ 30 KB', 'de JavaScript inicial'], ['sem WebGL', 'cai para uma versão estática'], ['a cada push', 'deploy no Azure Static Web Apps']];
+  const gap = 10;
+  const wn = (W - p * 2 - gap * 3) / 4;
+  numeros.forEach(([n, r], i) => {
+    const x = p + i * (wn + gap);
+    corpo += `<g class="in" ${atraso(i, 0.3, 0.1)}><rect x="${x}" y="${y}" width="${wn}" height="78" rx="10" fill="${C.painel2}"/>`
+      + `<rect x="${x}" y="${y}" width="${wn}" height="2" rx="1" fill="${cor}" fill-opacity=".6"/>`
+      + txt(x + 14, y + 33, n, { tam: 21, cor, peso: 800 })
+      + linhas(quebrar(r, wn - 26, 11.5), x + 14, y + 53, 15, { tam: 11.5, cor: C.suave }) + '</g>';
+  });
+  y += 78 + 28;
+  corpo += txt(p, y, 'STACK', { tam: 11, cor: C.suave, mono: true, peso: 700, ls: 2 });
+  y += 12;
+  const st = pilulas(['Astro', 'Three.js', 'TypeScript', 'WebGL', 'Claude', 'NestJS', 'Azure Static Web Apps'], p, y, W - p * 2 - 150, cor);
+  corpo += st.svg + txt(W - p, y + 17, 'abrir o site →', { tam: 14, cor, peso: 700, ancora: 'end' });
+  const h = y + st.altura + 30;
+  return svg(W, h, 'diegomello.me: portfólio interativo em 3D com chat de IA, em português e inglês, feito em Astro, Three.js e TypeScript. Primeira tela de até 100 KB, JavaScript inicial de até 30 KB, versão estática sem WebGL e deploy no Azure Static Web Apps a cada push.', moldura(W, h, cor, { brilho: 'tl' }) + corpo);
 }
 
 function arquitetura() {
@@ -255,7 +292,7 @@ function arquitetura() {
     discord: { x: 0, y: 4.2, w: 2, d: 2, h: 1.2, cor: C.violeta, nome: 'Discord', sub: 'servidor' },
     gateway: { x: 5.2, y: 2.1, w: 2, d: 2, h: 1.9, cor: C.ceu, nome: 'gateway', sub: 'NestJS · sessões' },
     rabbit: { x: 3.9, y: -3.1, w: 2, d: 2, h: 1, cor: C.argila, nome: 'RabbitMQ', sub: 'filas + DLQ' },
-    api: { x: 13.2, y: 1.9, w: 2.4, d: 2.4, h: 2.6, cor: C.violeta, nome: 'API', sub: '367 comandos' },
+    api: { x: 13.2, y: 1.9, w: 2.4, d: 2.4, h: 2.6, cor: C.violeta, nome: 'API', sub: '410 comandos' },
     mongo: { x: 13.4, y: 6.6, w: 2, d: 2, h: 1.1, cor: C.menta, nome: 'MongoDB', sub: '3 bancos' },
     media: { x: 13.4, y: -3.6, w: 2, d: 2, h: 1.4, cor: C.rosa, nome: 'media', sub: 'imagens em canvas' },
     pwa: { x: 18.6, y: 2.6, w: 1.2, d: 1.6, h: 3.2, cor: C.ouro, nome: 'PWA', sub: 'Angular + Ionic' },
@@ -328,8 +365,8 @@ function sugestoes() {
   return svg(W, h, 'Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025.', moldura(W, h, C.menta, { brilho: 'tl' }) + corpo);
 }
 
-function cartao({ cor, rotulo, titulo: tit, desc, chips: lista, selo, link }, alturaMin = 0) {
-  const w = 430;
+function cartao({ cor, rotulo, titulo: tit, desc, chips: lista, selo, link, largo }, alturaMin = 0) {
+  const w = largo ? W : 430;
   const p = 24;
   let corpo = txt(p, 36, rotulo, { tam: 11, cor, mono: true, peso: 700, ls: 2.5 })
     + txt(p, 70, tit, { tam: 24, peso: 800 });
@@ -362,12 +399,11 @@ const DESTAQUES = {
 };
 
 const FIRJAN = [
-  { cor: C.violeta, rotulo: 'NÚCLEO · ARQUITETURA', titulo: 'Desenvolvimento Avançado', desc: 'Faço parte do núcleo que define as diretrizes de arquitetura, design, qualidade e segurança dos sistemas da Firjan, com code review e padrões para os times.', chips: ['arquitetura', 'code review', 'padrões', 'segurança'] },
-  { cor: C.argila, rotulo: 'IA · QUALIDADE', titulo: 'Review de PR com Claude', desc: 'O Claude revisa os pull requests da Firjan, e o time passou a trabalhar com harness de IA.', chips: ['Claude', 'code review', 'CI'] },
-  { cor: C.menta, rotulo: 'GOVERNANÇA', titulo: 'Mapa de aplicações', desc: 'Todas as aplicações de TI da Firjan e suas integrações, com observabilidade e conformidade checada na esteira.', chips: ['TypeScript', 'observabilidade', 'conformidade'] },
-  { cor: C.ouro, rotulo: 'INOVAÇÃO', titulo: 'SGTI', desc: 'Sistema de gestão de tecnologia da área de Inovação e Tecnologia da Firjan.', chips: ['Angular', 'TypeScript'] },
-  { cor: C.ceu, rotulo: 'DEVOPS', titulo: 'Esteiras e infraestrutura', desc: 'Build, teste e deploy no Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS.', chips: ['Azure DevOps', 'Drupal', 'Terraform', 'AKS'] },
-  { cor: C.rosa, rotulo: 'SISTEMAS', titulo: 'Sistemas corporativos', desc: 'APIs em Node e .NET 8 com front-ends Angular e Ionic, como o sistema de comunicação e eventos e o portal de sorteios.', chips: ['Node.js', '.NET 8', 'Angular', 'Ionic'] },
+  { cor: C.violeta, rotulo: 'NÚCLEO · ARQUITETURA', titulo: 'Desenvolvimento avançado', desc: 'Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times.', chips: ['arquitetura', 'code review', 'padrões', 'segurança'] },
+  { cor: C.argila, rotulo: 'IA · TIME', titulo: 'IA no time', desc: 'Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA.', chips: ['Claude', 'agentes', 'MCP', 'OCR'] },
+  { cor: C.menta, rotulo: 'GOVERNANÇA', titulo: 'Governança de aplicações', desc: 'Inventário das aplicações de TI e suas integrações, observabilidade e conformidade na esteira.', chips: ['inventário', 'observabilidade', 'conformidade'] },
+  { cor: C.ceu, rotulo: 'DEVOPS', titulo: 'Esteiras e infraestrutura', desc: 'Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS.', chips: ['Azure DevOps', 'Drupal', 'Terraform', 'AKS'] },
+  { cor: C.rosa, rotulo: 'SISTEMAS', titulo: 'Sistemas corporativos', desc: 'APIs em Node e .NET 8 com front-ends Angular e Ionic.', chips: ['Node.js', '.NET 8', 'Angular', 'Ionic'], largo: true },
 ];
 
 function rodape() {
@@ -403,6 +439,7 @@ const pecas = {
   about: sobre(),
   wins: trajetoria(),
   certs: certificacoes(),
+  'project-site': site(),
   'project-bit': bit(),
   'bit-3d': arquitetura(),
   'bit-sugestoes': sugestoes(),
@@ -422,9 +459,10 @@ function dupla([a, b]) {
     + `<title>${titleDe(a)} | ${titleDe(b)}</title>\n${dentro(a, 0)}${dentro(b, W - 430)}</svg>\n`;
 }
 pecas['projects-duo'] = dupla(par(DESTAQUES.harness, DESTAQUES.ds));
-['a', 'b', 'c'].forEach((sufixo, k) => {
+['a', 'b'].forEach((sufixo, k) => {
   pecas[`firjan-${sufixo}`] = dupla(par(FIRJAN[k * 2], FIRJAN[k * 2 + 1]));
 });
+pecas['firjan-c'] = cartao(FIRJAN[4]);
 
 for (const [nome, conteudo] of Object.entries(pecas)) writeFileSync(join(SAIDA, `${nome}.svg`), conteudo);
 
@@ -469,6 +507,13 @@ ${badge('DIEGOMELLO.ME', '0e151b', 'astro', '38bdf8', LINKS.site, 'Portfólio em
 ## ${img('title-projects')}
 
 <p align="center">
+  <a href="${LINKS.site}">${img('project-site')}</a>
+</p>
+<p align="center">
+  <a href="${LINKS.site}"><img src="profile/site-capturas.jpg" width="100%" alt="Capturas do diegomello.me: a abertura com o grafo de tecnologias, o capítulo do Bit com a arquitetura em 3D, o mergulho da órbita até o Rio de Janeiro à noite e a sala com objetos clicáveis" /></a>
+</p>
+<p align="center"><sub>Capturas do site publicado: abertura, capítulo do Bit, mergulho da órbita ao Rio e a sala. <a href="${LINKS.site}">Abrir diegomello.me →</a></sub></p>
+<p align="center">
   ${linkBit(img('project-bit'))}
 </p>
 <p align="center">
@@ -491,14 +536,14 @@ ${['a', 'b', 'c'].map((s) => `<p align="center">\n  ${img(`firjan-${s}`)}\n</p>`
 ## ${img('title-stack')}
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,ts,js,angular,ionic,py,r,mongodb,postgres,mysql,redis,rabbitmq,azure,aws,docker,kubernetes,terraform,githubactions,git,linux,figma&theme=dark&perline=12" alt="Node.js, NestJS, .NET, C#, TypeScript, JavaScript, Angular, Ionic, Python, R, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Azure, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux e Figma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,ts,js,angular,ionic,astro,threejs,py,r,mongodb,postgres,mysql,redis,rabbitmq,azure,aws,docker,kubernetes,terraform,githubactions,git,linux,figma&theme=dark&perline=13" alt="Node.js, NestJS, .NET, C#, TypeScript, JavaScript, Angular, Ionic, Astro, Three.js, Python, R, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Azure, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux e Figma" />
 </p>
 
 ◆ **BACKEND**<br>
 <kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>.NET 8</kbd> <kbd>C#</kbd> <kbd>ASP.NET Core</kbd> <kbd>APIs REST</kbd> <kbd>microsserviços</kbd> <kbd>RabbitMQ</kbd> <kbd>JWT / OAuth2</kbd>
 
 ◆ **FRONT-END**<br>
-<kbd>Angular</kbd> <kbd>TypeScript</kbd> <kbd>Ionic</kbd> <kbd>RxJS</kbd> <kbd>PWA</kbd> <kbd>Web Components</kbd> <kbd>Storybook</kbd> <kbd>SCSS</kbd>
+<kbd>Angular</kbd> <kbd>TypeScript</kbd> <kbd>Ionic</kbd> <kbd>RxJS</kbd> <kbd>PWA</kbd> <kbd>Web Components</kbd> <kbd>Storybook</kbd> <kbd>SCSS</kbd> <kbd>Three.js</kbd> <kbd>Astro</kbd> <kbd>WebGL</kbd>
 
 ◆ **CLOUD E DEVOPS**<br>
 <kbd>Azure</kbd> <kbd>Azure DevOps</kbd> <kbd>AKS / Kubernetes</kbd> <kbd>Docker</kbd> <kbd>Terraform</kbd> <kbd>Drupal</kbd> <kbd>GitHub Actions</kbd> <kbd>Application Insights</kbd>

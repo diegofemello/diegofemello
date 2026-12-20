@@ -11,7 +11,7 @@
 ## <img src="profile/title-about.svg" width="100%" alt="01 / SOBRE" />
 
 <p align="center">
-  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan. AGORA: Tech Lead e dev full stack na Firjan, desde 2021. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e review de PR com Claude. NAS HORAS VAGAS: O Bit: comunidade no WhatsApp com PWA de jogos." />
+  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan. AGORA: Tech Lead e dev full stack na Firjan, desde 2021. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e harness de IA com Claude. NAS HORAS VAGAS: O Bit: comunidade no WhatsApp com PWA de jogos. SITE: diegomello.me, portfólio em 3D com chat de IA." />
 </p>
 
 ## <img src="profile/title-wins.svg" width="100%" alt="02 / TRAJETÓRIA" />
@@ -26,7 +26,14 @@
 ## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
 
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 367 comandos, 49 grupos, 6 mil commits." /></a>
+  <a href="https://diegomello.me"><img src="profile/project-site.svg" width="100%" alt="diegomello.me: portfólio interativo em 3D com chat de IA, em português e inglês, feito em Astro, Three.js e TypeScript. Primeira tela de até 100 KB, JavaScript inicial de até 30 KB, versão estática sem WebGL e deploy no Azure Static Web Apps a cada push." /></a>
+</p>
+<p align="center">
+  <a href="https://diegomello.me"><img src="profile/site-capturas.jpg" width="100%" alt="Capturas do diegomello.me: a abertura com o grafo de tecnologias, o capítulo do Bit com a arquitetura em 3D, o mergulho da órbita até o Rio de Janeiro à noite e a sala com objetos clicáveis" /></a>
+</p>
+<p align="center"><sub>Capturas do site publicado: abertura, capítulo do Bit, mergulho da órbita ao Rio e a sala. <a href="https://diegomello.me">Abrir diegomello.me →</a></sub></p>
+<p align="center">
+  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 410 comandos, 49 grupos, 6 mil commits." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, que entrega cada mensagem direto à API NestJS. A API usa MongoDB, pede imagens ao serviço de media, atualiza o PWA ao vivo e manda as respostas de volta ao gateway por filas do RabbitMQ." /></a>
@@ -42,13 +49,13 @@
 ## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
 
 <p align="center">
-  <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento Avançado: Faço parte do núcleo que define as diretrizes de arquitetura, design, qualidade e segurança dos sistemas da Firjan, com code review e padrões para os times. | Review de PR com Claude: O Claude revisa os pull requests da Firjan, e o time passou a trabalhar com harness de IA." />
+  <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento avançado: Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times. | IA no time: Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA." />
 </p>
 <p align="center">
-  <img src="profile/firjan-b.svg" width="100%" alt="Mapa de aplicações: Todas as aplicações de TI da Firjan e suas integrações, com observabilidade e conformidade checada na esteira. | SGTI: Sistema de gestão de tecnologia da área de Inovação e Tecnologia da Firjan." />
+  <img src="profile/firjan-b.svg" width="100%" alt="Governança de aplicações: Inventário das aplicações de TI e suas integrações, observabilidade e conformidade na esteira. | Esteiras e infraestrutura: Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS." />
 </p>
 <p align="center">
-  <img src="profile/firjan-c.svg" width="100%" alt="Esteiras e infraestrutura: Build, teste e deploy no Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS. | Sistemas corporativos: APIs em Node e .NET 8 com front-ends Angular e Ionic, como o sistema de comunicação e eventos e o portal de sorteios." />
+  <img src="profile/firjan-c.svg" width="100%" alt="Sistemas corporativos: APIs em Node e .NET 8 com front-ends Angular e Ionic." />
 </p>
 
 <p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
@@ -56,14 +63,14 @@
 ## <img src="profile/title-stack.svg" width="100%" alt="05 / TECNOLOGIAS" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,ts,js,angular,ionic,py,r,mongodb,postgres,mysql,redis,rabbitmq,azure,aws,docker,kubernetes,terraform,githubactions,git,linux,figma&theme=dark&perline=12" alt="Node.js, NestJS, .NET, C#, TypeScript, JavaScript, Angular, Ionic, Python, R, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Azure, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux e Figma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs,ts,js,angular,ionic,astro,threejs,py,r,mongodb,postgres,mysql,redis,rabbitmq,azure,aws,docker,kubernetes,terraform,githubactions,git,linux,figma&theme=dark&perline=13" alt="Node.js, NestJS, .NET, C#, TypeScript, JavaScript, Angular, Ionic, Astro, Three.js, Python, R, MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ, Azure, AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux e Figma" />
 </p>
 
 ◆ **BACKEND**<br>
 <kbd>Node.js</kbd> <kbd>NestJS</kbd> <kbd>.NET 8</kbd> <kbd>C#</kbd> <kbd>ASP.NET Core</kbd> <kbd>APIs REST</kbd> <kbd>microsserviços</kbd> <kbd>RabbitMQ</kbd> <kbd>JWT / OAuth2</kbd>
 
 ◆ **FRONT-END**<br>
-<kbd>Angular</kbd> <kbd>TypeScript</kbd> <kbd>Ionic</kbd> <kbd>RxJS</kbd> <kbd>PWA</kbd> <kbd>Web Components</kbd> <kbd>Storybook</kbd> <kbd>SCSS</kbd>
+<kbd>Angular</kbd> <kbd>TypeScript</kbd> <kbd>Ionic</kbd> <kbd>RxJS</kbd> <kbd>PWA</kbd> <kbd>Web Components</kbd> <kbd>Storybook</kbd> <kbd>SCSS</kbd> <kbd>Three.js</kbd> <kbd>Astro</kbd> <kbd>WebGL</kbd>
 
 ◆ **CLOUD E DEVOPS**<br>
 <kbd>Azure</kbd> <kbd>Azure DevOps</kbd> <kbd>AKS / Kubernetes</kbd> <kbd>Docker</kbd> <kbd>Terraform</kbd> <kbd>Drupal</kbd> <kbd>GitHub Actions</kbd> <kbd>Application Insights</kbd>
