@@ -45,6 +45,9 @@
   <img src="profile/projects-duo.svg" width="100%" alt="Harness de IA: O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam. | Design System Firjan: Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
 </p>
 <p align="center"><sub><a href="https://github.com/diegofemello/harness-claude">Harness de IA: ver o repositório →</a></sub></p>
+<p align="center">
+  <a href="https://github.com/diegofemello/alexa-claude"><img src="profile/project-alexa.svg" width="100%" alt="Alexa com Claude: Skill pessoal da Alexa que conversa com o Claude e transforma pedidos de voz em issues do GitHub: faz as perguntas que faltam, lê o resumo em voz alta e só cria a issue depois do sim." /></a>
+</p>
 
 ## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
 

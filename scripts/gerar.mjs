@@ -396,6 +396,11 @@ const DESTAQUES = {
     desc: 'Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas.',
     chips: ['Angular 21', 'Web Components', 'Storybook', 'Figma'],
   },
+  alexa: {
+    cor: C.violeta, rotulo: 'VOZ · CLAUDE', titulo: 'Alexa com Claude', selo: 'PÚBLICO',
+    desc: 'Skill pessoal da Alexa que conversa com o Claude e transforma pedidos de voz em issues do GitHub: faz as perguntas que faltam, lê o resumo em voz alta e só cria a issue depois do sim.',
+    chips: ['Node.js', 'AWS Lambda', 'ask-sdk', 'API da Anthropic', 'GitHub API', 'OIDC'], link: 'ver repositório', largo: true,
+  },
 };
 
 const FIRJAN = [
@@ -463,6 +468,7 @@ pecas['projects-duo'] = dupla(par(DESTAQUES.harness, DESTAQUES.ds));
   pecas[`firjan-${sufixo}`] = dupla(par(FIRJAN[k * 2], FIRJAN[k * 2 + 1]));
 });
 pecas['firjan-c'] = cartao(FIRJAN[4]);
+pecas['project-alexa'] = cartao(DESTAQUES.alexa);
 
 for (const [nome, conteudo] of Object.entries(pecas)) writeFileSync(join(SAIDA, `${nome}.svg`), conteudo);
 
@@ -472,6 +478,7 @@ const LINKS = {
   curriculo: 'https://github.com/diegofemello/diegofemello/raw/master/curriculo-diego-mello.pdf',
   bit: 'https://github.com/diegofemello/bit',
   harness: 'https://github.com/diegofemello/harness-claude',
+  alexa: 'https://github.com/diegofemello/alexa-claude',
   email: 'mailto:diegofemello@hotmail.com',
 };
 
@@ -526,6 +533,9 @@ ${badge('DIEGOMELLO.ME', '0e151b', 'astro', '38bdf8', LINKS.site, 'Portfólio em
   ${img('projects-duo')}
 </p>
 ${PUBLICADO.harness ? `<p align="center"><sub><a href="${LINKS.harness}">Harness de IA: ver o repositório →</a></sub></p>` : ''}
+<p align="center">
+  <a href="${LINKS.alexa}">${img('project-alexa')}</a>
+</p>
 
 ## ${img('title-firjan')}
 
