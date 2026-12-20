@@ -258,7 +258,7 @@ function site() {
   corpo += sel.svg;
   y += 46;
   corpo += txt(p, y, 'diegomello.me', { tam: 34, peso: 800 })
-    + txt(p + 232, y - 2, 'portfólio em 3D com chat de IA', { tam: 16, cor: C.suave });
+    + txt(p + 278, y - 2, 'portfólio em 3D com chat de IA', { tam: 16, cor: C.suave });
   y += 34;
   const desc = quebrar('Site interativo feito em Astro, Three.js e TypeScript. Cada capítulo (Bit, harness, Firjan e trajetória) vira uma cena 3D na rolagem, com paradas, um mergulho da órbita até o Rio à noite e uma sala com objetos clicáveis.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
