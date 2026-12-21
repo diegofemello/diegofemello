@@ -147,7 +147,6 @@ const FAIXAS = [
 /** Itens da linha do tempo: início e fim em 'AAAA' ou 'AAAA-MM'; fim 'hoje' marca o que continua. */
 const MARCOS = [
   { faixa: 'trabalho', titulo: 'Randstad Brasil', papel: 'técnico de infraestrutura', ini: '2015-11', fim: '2021-06', periodo: 'nov 2015 – jun 2021' },
-  { faixa: 'trabalho', titulo: 'Eco Sistemas', papel: 'analista de sistemas', ini: '2021-03', fim: '2021-06', periodo: 'mar – jun 2021' },
   { faixa: 'trabalho', titulo: 'Firjan', papel: 'de analista desenvolvedor a Tech Lead', ini: '2021-07', fim: 'hoje', periodo: 'desde jul 2021' },
   { faixa: 'formacao', titulo: 'Graduação em ADS', papel: 'Análise e Desenvolvimento de Sistemas · Estácio', ini: '2015', fim: '2018', periodo: '2015 – 2018' },
   { faixa: 'formacao', titulo: 'Pós em Cloud Computing', papel: 'Arquitetura e Projetos · Estácio', ini: '2020', fim: '2021', periodo: '2020 – 2021' },

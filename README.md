@@ -34,7 +34,7 @@
 ## <img src="profile/title-timeline.svg" width="100%" alt="03 / TRAJETÓRIA" />
 
 <p align="center">
-  <img src="profile/timeline.svg" width="100%" alt="Trajetória em faixas, de 2015 até hoje. Trabalho: Randstad Brasil, técnico de infraestrutura, nov 2015 – jun 2021; Eco Sistemas, analista de sistemas, mar – jun 2021; Firjan, de analista desenvolvedor a Tech Lead, desde jul 2021, atual. Formação: Graduação em ADS, Análise e Desenvolvimento de Sistemas · Estácio, 2015 – 2018; Pós em Cloud Computing, Arquitetura e Projetos · Estácio, 2020 – 2021; MBA em Data Science e Analytics, USP/Esalq, 2021 – 2023. Projetos: Bit, bot no WhatsApp, site em 2024, Discord em 2026, desde 2022, atual; harness-claude, harness de IA, código público, desde 2026, atual; diegomello.me, este portfólio, desde dez 2026, atual." />
+  <img src="profile/timeline.svg" width="100%" alt="Trajetória em faixas, de 2015 até hoje. Trabalho: Randstad Brasil, técnico de infraestrutura, nov 2015 – jun 2021; Firjan, de analista desenvolvedor a Tech Lead, desde jul 2021, atual. Formação: Graduação em ADS, Análise e Desenvolvimento de Sistemas · Estácio, 2015 – 2018; Pós em Cloud Computing, Arquitetura e Projetos · Estácio, 2020 – 2021; MBA em Data Science e Analytics, USP/Esalq, 2021 – 2023. Projetos: Bit, bot no WhatsApp, site em 2024, Discord em 2026, desde 2022, atual; harness-claude, harness de IA, código público, desde 2026, atual; diegomello.me, este portfólio, desde dez 2026, atual." />
 </p>
 <p align="center">
   <img src="profile/certs.svg" width="100%" alt="Certificações: Azure Fundamentals, ITIL 4 Foundation, Scrum Foundation Professional, Claude 101, Web Designer Developer" />
