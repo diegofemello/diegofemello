@@ -10,7 +10,7 @@ mkdirSync(SAIDA, { recursive: true });
 const DA_ACTION = new Set(['stats.svg', 'langs.svg', 'heatmap.svg', 'heatmap-3d.svg']);
 for (const f of readdirSync(SAIDA)) if (f.endsWith('.svg') && !DA_ACTION.has(f)) rmSync(join(SAIDA, f));
 
-const PUBLICADO = { bit: true, harness: true };
+const PUBLICADO = { bit: true, harness: true, jogo3d: false };
 
 const CSS_3D ='.sobe{animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}@keyframes sobe{from{opacity:0;transform:translateY(-34px)}to{opacity:1;transform:none}}'
   + '.fluxo{animation:fluxo 1s linear infinite}@keyframes fluxo{to{stroke-dashoffset:-24}}';
@@ -52,7 +52,7 @@ function cabecalho() {
     [['    Stack', prop], [' = ', pt], ['[', pt], ['"Node"', str], [', ', pt], ['".NET"', str], [', ', pt], ['"Angular"', str], [', ', pt], ['"Azure"', str], ['],', pt]],
     [['    Foco', prop], [' = ', pt], ['[', pt], ['"arquitetura"', str], [', ', pt], ['"DevOps"', str], [', ', pt], ['"IA"', str], ['],', pt]],
     [['    IA', prop], [' = ', pt], ['"Claude Code + MCP"', str], [',', pt]],
-    [['    Bit', prop], [' = ', pt], ['"+1.000 usuários ativos"', str], [',', pt]],
+    [['    Projetos', prop], [' = ', pt], ['[', pt], ['"Bit"', str], [', ', pt], ['"harness-claude"', str], ['],', pt]],
     [['};', pt]],
   ];
   let editor = `<rect x="690" y="62" width="456" height="240" rx="12" fill="${C.painel}" stroke="${C.borda}"/>`
@@ -108,17 +108,18 @@ function titulo(num, comando, rotulo, cor) {
 }
 
 function sobre() {
-  const h = 452;
-  const intro = quebrar('Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan.', 540, 18);
+  const intro = quebrar('Desenvolvedor full stack no Rio de Janeiro, em tecnologia desde 2015. Hoje sou Tech Lead na Firjan, com foco em arquitetura, DevOps e IA.', 540, 18);
   const itens = [
-    ['AGORA', C.ceu, 'Tech Lead e dev full stack na Firjan, desde 2021'],
+    ['AGORA', C.ceu, 'Firjan, de analista desenvolvedor a Tech Lead, desde 2021'],
+    ['ANTES', C.menta, 'Infraestrutura na Randstad e análise de sistemas na Eco Sistemas'],
     ['CONSTRÓI', C.violeta, 'Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic'],
-    ['ENTREGA', C.menta, 'Esteiras no Azure DevOps, Terraform e Kubernetes no AKS'],
+    ['ENTREGA', C.ceu, 'Esteiras no Azure DevOps, Terraform e Kubernetes no AKS'],
     ['CRIOU', C.rosa, 'O design system da Firjan, do Figma ao Storybook'],
     ['IA', C.argila, 'Agentes, servidores MCP e harness de IA com Claude'],
-    ['NAS HORAS VAGAS', C.ouro, 'O Bit: comunidade no WhatsApp com PWA de jogos'],
-    ['SITE', C.ceu, 'diegomello.me, portfólio em 3D com chat de IA'],
+    ['FORMAÇÃO', C.violeta, 'ADS, pós em Cloud Computing e MBA em Data Science (USP/Esalq)'],
+    ['PROJETO PESSOAL', C.ouro, 'O Bit, comunidade no WhatsApp com PWA de jogos, desde 2022'],
   ];
+  const h = 214 + (itens.length - 1) * 33 + 40;
   let corpo = moldura(W, h, C.ceu, { brilho: 'tl', faixa: false }) + cantos(W, h)
     + linhas(intro, 40, 56, 28, { tam: 18 })
     + tesserato({ cx: 742, cy: 98, escala: 190 })
@@ -137,39 +138,108 @@ function sobre() {
   return svg(W, h, `Sobre: ${intro.join(' ')} ${itens.map((i) => `${i[0]}: ${i[2]}`).join('. ')}.`, corpo);
 }
 
-const MARCOS = [
-  ['2015', 'Infraestrutura', 'Randstad · suporte a sistemas aeroportuários', C.menta],
-  ['2018', 'Graduação em ADS', 'Análise e Desenvolvimento de Sistemas · Estácio', C.violeta],
-  ['2021', 'Firjan', 'De analista de sistemas a Tech Lead', C.ceu],
-  ['2021', 'Pós em Cloud', 'Arquitetura e Projetos de Cloud Computing · Estácio', C.ceu],
-  ['2022', 'Nasce o Bit', 'Bot em grupos de WhatsApp', C.ouro],
-  ['2023', 'MBA em Data Science', 'Data Science & Analytics · USP/Esalq', C.menta],
-  ['2024', 'Site do Bit', 'PWA de jogos e coleção, com a mesma economia do bot', C.ouro],
+const FAIXAS = [
+  { id: 'trabalho', rotulo: 'TRABALHO', cor: C.ceu },
+  { id: 'formacao', rotulo: 'FORMAÇÃO', cor: C.violeta },
+  { id: 'projetos', rotulo: 'PROJETOS', cor: C.ouro },
 ];
 
+/** Itens da linha do tempo: início e fim em 'AAAA' ou 'AAAA-MM'; fim 'hoje' marca o que continua. */
+const MARCOS = [
+  { faixa: 'trabalho', titulo: 'Randstad Brasil', papel: 'técnico de infraestrutura', ini: '2015-11', fim: '2021-06', periodo: 'nov 2015 – jun 2021' },
+  { faixa: 'trabalho', titulo: 'Eco Sistemas', papel: 'analista de sistemas', ini: '2021-03', fim: '2021-06', periodo: 'mar – jun 2021' },
+  { faixa: 'trabalho', titulo: 'Firjan', papel: 'de analista desenvolvedor a Tech Lead', ini: '2021-07', fim: 'hoje', periodo: 'desde jul 2021' },
+  { faixa: 'formacao', titulo: 'Graduação em ADS', papel: 'Análise e Desenvolvimento de Sistemas · Estácio', ini: '2015', fim: '2018', periodo: '2015 – 2018' },
+  { faixa: 'formacao', titulo: 'Pós em Cloud Computing', papel: 'Arquitetura e Projetos · Estácio', ini: '2020', fim: '2021', periodo: '2020 – 2021' },
+  { faixa: 'formacao', titulo: 'MBA em Data Science e Analytics', papel: 'USP/Esalq', ini: '2021', fim: '2023', periodo: '2021 – 2023' },
+  { faixa: 'projetos', titulo: 'Bit', papel: 'bot no WhatsApp, site em 2024, Discord em 2026', ini: '2022', fim: 'hoje', periodo: 'desde 2022' },
+  { faixa: 'projetos', titulo: 'harness-claude', papel: 'harness de IA, código público', ini: '2026', fim: 'hoje', periodo: 'desde 2026' },
+  { faixa: 'projetos', titulo: 'diegomello.me', papel: 'este portfólio', ini: '2026-12', fim: 'hoje', periodo: 'desde dez 2026' },
+];
+
+const AGORA = new Date();
+const ANO_HOJE = AGORA.getFullYear() + (AGORA.getMonth() + 1) / 12;
+
+/** 'AAAA' ou 'AAAA-MM' em ano fracionário; no fim, o mês (ou o ano) conta inteiro. */
+function emAno(data, fim) {
+  if (data === 'hoje') return ANO_HOJE;
+  const [a, m] = data.split('-').map(Number);
+  if (m === undefined) return fim ? a + 1 : a;
+  return a + (m - 1) / 12 + (fim ? 1 / 12 : 0);
+}
+
 function trajetoria() {
-  const n = MARCOS.length;
-  const passo = (W - 80) / n;
-  const yL = 64;
-  let corpo = `<defs><linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="${C.menta}"/><stop offset=".5" stop-color="${C.ceu}"/><stop offset="1" stop-color="${C.ouro}"/></linearGradient></defs>`
-    + `<line x1="40" y1="${yL}" x2="${W - 40}" y2="${yL}" stroke="${C.borda}" stroke-width="2"/>`
-    + `<rect x="40" y="${yL - 1}" width="0" height="2" fill="url(#tl)"><animate attributeName="width" from="0" to="${W - 80}" dur="2.2s" begin=".2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/></rect>`;
-  let maxY = 0;
-  MARCOS.forEach(([ano, tit, sub, cor], i) => {
-    const x = 40 + i * passo + 6;
-    const lt = quebrar(tit, passo - 18, 14.5);
-    const ls = quebrar(sub, passo - 18, 12);
-    corpo += `<g class="in" ${atraso(i, 0.3, 0.2)}>`
-      + txt(x, yL - 18, ano, { tam: 13, cor, mono: true, peso: 700, ls: 1 })
-      + `<circle cx="${x + 7}" cy="${yL}" r="11" fill="none" stroke="${cor}" stroke-opacity=".3" stroke-dasharray="2 4"><animateTransform attributeName="transform" type="rotate" from="0 ${x + 7} ${yL}" to="360 ${x + 7} ${yL}" dur="10s" repeatCount="indefinite"/></circle>`
-      + `<circle cx="${x + 7}" cy="${yL}" r="6" fill="${C.painel}" stroke="${cor}" stroke-width="2.5"/>`
-      + linhas(lt, x, yL + 36, 19, { tam: 14.5, peso: 700 })
-      + linhas(ls, x, yL + 40 + lt.length * 19, 16.5, { tam: 12, cor: C.suave })
-      + '</g>';
-    maxY = Math.max(maxY, yL + 40 + lt.length * 19 + ls.length * 16.5);
+  const x0 = 40;
+  const xH = 792;
+  const ano0 = 2015;
+  const ax = (ano) => x0 + ((ano - ano0) / (ANO_HOJE - ano0)) * (xH - x0);
+  const T_TIT = 14.5;
+  const T_PER = 11;
+  const T_PAP = 12.5;
+  const FOLGA = 18;
+  const PASSO = 50;
+  const yEixo = 36;
+  const larguraTitulo = (s) => largura(s, T_TIT) * 1.1;
+
+  let corpo = '';
+  let y = yEixo + 30;
+  const faixas = FAIXAS.map((f) => {
+    const linhasDaFaixa = [];
+    const itens = MARCOS.filter((m) => m.faixa === f.id).map((m) => {
+      const a = ax(emAno(m.ini, false));
+      const b = ax(emAno(m.fim, true));
+      const wTit = larguraTitulo(m.titulo) + 12 + largura(m.periodo, T_PER, true);
+      const wRot = Math.max(wTit, largura(m.papel, T_PAP));
+      const direita = a + wRot > xH - 10;
+      const [r0, r1] = direita ? [xH - 10 - wRot, xH - 10] : [a, a + wRot];
+      const fimBarra = m.fim === 'hoje' ? W : b;
+      let linha = linhasDaFaixa.findIndex((l) => l.rotulo + FOLGA <= r0 && l.barra <= a + 0.5);
+      if (linha === -1) linha = linhasDaFaixa.push({ rotulo: -Infinity, barra: -Infinity }) - 1;
+      linhasDaFaixa[linha] = { rotulo: Math.max(linhasDaFaixa[linha].rotulo, r1), barra: Math.max(linhasDaFaixa[linha].barra, fimBarra) };
+      return { ...m, a, b, wTit, direita, linha };
+    });
+    const topo = y;
+    y += 26 + linhasDaFaixa.length * PASSO + 16;
+    return { ...f, itens, topo };
   });
-  const h = Math.ceil(maxY + 18);
-  return svg(W, h, `Trajetória: ${MARCOS.map((m) => `${m[0]} ${m[1]}`).join(', ')}`, moldura(W, h, C.violeta, { brilho: 'tr' }) + corpo);
+  const h = y + 10;
+
+  for (let ano = ano0; ano <= AGORA.getFullYear(); ano++) {
+    const x = ax(ano);
+    corpo += `<line x1="${x}" y1="${yEixo + 10}" x2="${x}" y2="${h - 16}" stroke="${C.borda}" stroke-dasharray="2 5"/>`;
+    if (ANO_HOJE - ano > 0.55) corpo += txt(x, yEixo, String(ano), { tam: 12, cor: C.suave, mono: true, ancora: 'middle' });
+  }
+  corpo += `<line x1="${xH}" y1="${yEixo + 10}" x2="${xH}" y2="${h - 16}" stroke="${C.menta}" stroke-opacity=".55" stroke-dasharray="4 4"/>`
+    + txt(xH, yEixo, 'hoje', { tam: 12, cor: C.menta, mono: true, peso: 700, ancora: 'middle' });
+
+  let k = 0;
+  for (const f of faixas) {
+    corpo += txt(x0, f.topo + 14, f.rotulo, { tam: 11, cor: f.cor, mono: true, peso: 700, ls: 2.5 })
+      + `<line x1="${x0 + largura(f.rotulo, 11, true) + 2.5 * f.rotulo.length + 10}" y1="${f.topo + 10}" x2="${W - 40}" y2="${f.topo + 10}" stroke="${C.borda}"/>`;
+    for (const m of f.itens) {
+      const yT = f.topo + 26 + m.linha * PASSO + 14;
+      const yB = yT + 26;
+      const xTxt = m.direita ? xH - 10 - Math.max(m.wTit, largura(m.papel, T_PAP)) : m.a;
+      const larg = Math.max(m.b - m.a - 2, 6);
+      const atual = m.fim === 'hoje';
+      const id = `b${k}`;
+      corpo += `<g class="in" ${atraso(k, 0.3, 0.12)}>`
+        + txt(xTxt, yT, m.titulo, { tam: T_TIT, peso: 700 })
+        + txt(xTxt + larguraTitulo(m.titulo) + 12, yT, m.periodo, { tam: T_PER, cor: C.suave, mono: true })
+        + txt(xTxt, yT + 17, m.papel, { tam: T_PAP, cor: C.corpo })
+        + (atual ? `<defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${f.cor}"/><stop offset="1" stop-color="${f.cor}" stop-opacity="0"/></linearGradient></defs>`
+          + `<rect x="${xH - 1}" y="${yB}" width="26" height="8" fill="url(#${id})"/>`
+          + `<path d="M${xH + 27} ${yB - 1} l6 5 l-6 5" fill="none" stroke="${f.cor}" stroke-opacity=".7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
+          + txt(xH + 40, yB + 8, 'atual', { tam: 11, cor: C.menta, mono: true, peso: 700 })
+          + `<circle cx="${xH}" cy="${yB + 4}" r="3" fill="${C.menta}" class="pulso"/>` : '')
+        + `<rect x="${m.a + 1}" y="${yB}" width="0" height="8" rx="4" fill="${f.cor}" fill-opacity="${atual ? 1 : 0.55}">`
+        + `<animate attributeName="width" from="0" to="${larg}" dur="1.1s" begin="${(0.3 + k * 0.12).toFixed(2)}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/></rect>`
+        + '</g>';
+      k++;
+    }
+  }
+  const descreve = faixas.map((f) => `${f.rotulo[0]}${f.rotulo.slice(1).toLowerCase()}: ${f.itens.map((m) => `${m.titulo}, ${m.papel}, ${m.periodo}${m.fim === 'hoje' ? ', atual' : ''}`).join('; ')}`).join('. ');
+  return svg(W, h, `Trajetória em faixas, de 2015 até hoje. ${descreve}.`, moldura(W, h, C.violeta, { brilho: 'tr' }) + corpo);
 }
 
 function certificacoes() {
@@ -222,7 +292,7 @@ function bit() {
   const desc = quebrar('Começou em 2022 como bot em grupos de WhatsApp. Em 2024 ganhou o site, um PWA com coleção de cards e itens, missões, raids, leilões e dezenas de minigames, com a mesma economia do bot. Hoje também atende no Discord.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 6;
-  const numeros = [['1 milhão', 'lançamentos na economia'], ['324 mil', 'itens colecionados'], ['+1 mil', 'usuários ativos'], ['410', 'comandos no ar'], ['49', 'grupos'], ['6 mil', 'commits']];
+  const numeros = [['1 milhão', 'lançamentos na economia virtual'], ['324 mil', 'itens na coleção'], ['+ de mil', 'usuários ativos'], ['4.413', 'sugestões'], ['410', 'comandos no ar'], ['49', 'grupos']];
   const gap = 10;
   const wn = (W - p * 2 - gap * 5) / 6;
   numeros.forEach(([n, r], i) => {
@@ -243,10 +313,10 @@ function bit() {
   y += eng.altura + 26;
   corpo += txt(p, y, 'STACK', { tam: 11, cor: C.suave, mono: true, peso: 700, ls: 2 });
   y += 12;
-  const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Discord', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
+  const st = pilulas(['NestJS 12', 'Angular 22', 'Ionic', 'MongoDB', 'RabbitMQ', 'Azure', 'Claude', 'MCP'], p, y, W - p * 2 - 170, C.ouro);
   corpo += st.svg + (PUBLICADO.bit ? txt(W - p, y + 17, 'estudo de caso →', { tam: 14, cor: C.ouro, peso: 700, ancora: 'end' }) : '');
   const h = y + st.altura + 30;
-  return svg(W, h, 'Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 410 comandos, 49 grupos, 6 mil commits.', moldura(W, h, C.ouro) + corpo);
+  return svg(W, h, 'Bit, projeto pessoal no ar desde 2022: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia virtual, 324 mil itens na coleção, mais de mil usuários ativos, 4.413 sugestões da comunidade, 410 comandos no ar e 49 grupos.', moldura(W, h, C.ouro) + corpo);
 }
 
 function site() {
@@ -260,13 +330,13 @@ function site() {
   corpo += txt(p, y, 'diegomello.me', { tam: 34, peso: 800 })
     + txt(p + 278, y - 2, 'portfólio em 3D com chat de IA', { tam: 16, cor: C.suave });
   y += 34;
-  const desc = quebrar('Site interativo feito em Astro, Three.js e TypeScript. Cada capítulo (Bit, harness, Firjan e trajetória) vira uma cena 3D na rolagem, com paradas, um mergulho da órbita até o Rio à noite e uma sala com objetos clicáveis.', W - p * 2, 15);
+  const desc = quebrar('Site interativo feito em Astro, Three.js e TypeScript. Cada capítulo (Firjan, trajetória, Bit e harness) vira uma cena 3D na rolagem, com paradas, um mergulho da órbita até o Rio à noite e uma sala com objetos clicáveis.', W - p * 2, 15);
   corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
   y += desc.length * 23 + 4;
   const chat = quebrar('O chat "pergunte sobre a minha carreira" responde com Claude, pela API em NestJS do Bit, com limite por IP, cota diária, teto de gasto e guarda de saída.', W - p * 2, 15);
   corpo += linhas(chat, p, y, 23, { tam: 15, cor: C.corpo });
   y += chat.length * 23 + 8;
-  const numeros = [['≤ 100 KB', 'primeira tela, checado no build'], ['≤ 30 KB', 'de JavaScript inicial'], ['sem WebGL', 'cai para uma versão estática'], ['a cada push', 'deploy no Azure Static Web Apps']];
+  const numeros = [['≤ 100 KB', 'de primeira tela, com teto checado no build'], ['≤ 30 KB', 'de JavaScript inicial'], ['sem WebGL', 'vira uma versão estática'], ['a cada push', 'faz deploy no Azure Static Web Apps']];
   const gap = 10;
   const wn = (W - p * 2 - gap * 3) / 4;
   numeros.forEach(([n, r], i) => {
@@ -310,59 +380,28 @@ function arquitetura() {
   return svg(W, h, 'Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, que entrega cada mensagem direto à API NestJS. A API usa MongoDB, pede imagens ao serviço de media, atualiza o PWA ao vivo e manda as respostas de volta ao gateway por filas do RabbitMQ.', corpo, CSS_3D);
 }
 
-function sugestoes() {
+function firjanTopo() {
   const p = 36;
-  const etapas = [
-    ['Sugere', 'o membro manda pelo grupo ou pelo site', C.menta],
-    ['IA avalia', 'lê o texto e o print e acha duplicatas', C.argila],
-    ['Prioriza', 'viabilidade e impacto definem a fila', C.ouro],
-    ['Entrega', 'o workflow de agentes implementa e testa', C.violeta],
-    ['Avisa', 'sai no changelog e o autor é notificado', C.ceu],
-  ];
-  let corpo = txt(p, 40, 'BIT · FEITO COM A COMUNIDADE', { tam: 11, cor: C.menta, mono: true, peso: 700, ls: 2.5 })
-    + txt(p, 68, 'Quem decide o que entra no Bit é a comunidade', { tam: 20, peso: 800 })
-    + txt(p, 92, 'Cada sugestão passa por uma esteira, do grupo até o changelog.', { tam: 14.5, cor: C.corpo });
-  const gap = 14;
-  const we = (W - p * 2 - gap * 4) / 5;
-  const yT = 122;
-  const yS = 140;
-  const hS = 146;
-  const xIni = p + 24;
-  const xFim = p + 4 * (we + gap) + 24;
-  corpo += `<line x1="${xIni}" y1="${yT}" x2="${xFim}" y2="${yT}" stroke="${C.borda}" stroke-width="2"/>`
-    + `<circle r="5" cy="${yT}" fill="${C.menta}" filter="url(#bs)"><animate attributeName="cx" values="${xIni};${xFim}" dur="5s" repeatCount="indefinite"/>`
-    + `<animate attributeName="fill" values="${etapas.map((e) => e[2]).join(';')}" dur="5s" repeatCount="indefinite"/></circle>`
-    + '<defs><filter id="bs" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
-  etapas.forEach(([tit, sub, cor], i) => {
-    const x = p + i * (we + gap);
-    corpo += `<g class="in" ${atraso(i, 0.2, 0.15)}>`
-      + `<circle cx="${x + 24}" cy="${yT}" r="4" fill="${C.painel}" stroke="${cor}" stroke-width="2"/>`
-      + `<rect x="${x}" y="${yS}" width="${we}" height="${hS}" rx="10" fill="${C.painel2}"/>`
-      + `<rect x="${x}" y="${yS}" width="${we}" height="3" rx="1.5" fill="${cor}" fill-opacity=".7"/>`
-      + `<circle cx="${x + 30}" cy="${yS + 34}" r="15" fill="${cor}" fill-opacity=".12" stroke="${cor}" stroke-opacity=".6" stroke-width="2"/>`
-      + txt(x + 30, yS + 39.5, String(i + 1), { tam: 14, cor, peso: 800, ancora: 'middle' })
-      + txt(x + 16, yS + 76, tit, { tam: 15.5, peso: 800 })
-      + linhas(quebrar(sub, we - 30, 12), x + 16, yS + 96, 16, { tam: 12, cor: C.suave })
-      + '</g>';
-  });
-  const yN = yS + hS + 18;
-  const numeros = [
-    ['4.288', 'sugestões recebidas', C.menta],
-    ['2.294', 'avaliadas por IA', C.argila],
-    ['1.330', 'viraram correção', C.ceu],
-    ['740', 'viraram novidade', C.ouro],
-  ];
-  const wn = (W - p * 2 - 12 * 3) / 4;
-  numeros.forEach(([n, r, cor], i) => {
-    const x = p + i * (wn + 12);
-    corpo += `<g class="in" ${atraso(i, 1, 0.12)}><rect x="${x}" y="${yN}" width="${wn}" height="72" rx="10" fill="${C.painel2}"/>`
-      + `<rect x="${x}" y="${yN + 16}" width="3" height="40" rx="1.5" fill="${cor}"/>`
-      + txt(x + 18, yN + 34, n, { tam: 26, cor, peso: 800 })
-      + txt(x + 18, yN + 56, r, { tam: 12.5, cor: C.suave }) + '</g>';
-  });
-  const h = yN + 72 + 30;
-  corpo += txt(W - p, h - 12, 'desde junho de 2025', { tam: 10.5, cor: C.apagado, mono: true, ancora: 'end' });
-  return svg(W, h, 'Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025.', moldura(W, h, C.menta, { brilho: 'tl' }) + corpo);
+  let y = 40;
+  let corpo = txt(p, y, 'TRABALHO · RIO DE JANEIRO · DESDE JUL 2021', { tam: 11, cor: C.rosa, mono: true, peso: 700, ls: 2.5 });
+  const xAtual = W - p - 86;
+  corpo += `<rect x="${xAtual}" y="${y - 16}" width="86" height="24" rx="12" fill="${C.menta}" fill-opacity=".12" stroke="${C.menta}" stroke-opacity=".5"/>`
+    + `<circle cx="${xAtual + 13}" cy="${y - 4}" r="3.5" fill="${C.menta}" class="pulso"/>`
+    + txt(xAtual + 49, y + 0.5, 'ATUAL', { tam: 10.5, cor: C.menta, mono: true, peso: 700, ls: 1, ancora: 'middle' });
+  y += 46;
+  corpo += txt(p, y, 'Firjan', { tam: 34, peso: 800 })
+    + txt(p + largura('Firjan', 34) + 14, y - 2, 'de analista desenvolvedor a Tech Lead', { tam: 18, cor: C.suave });
+  y += 34;
+  const desc = quebrar('No núcleo de desenvolvimento avançado: arquitetura e padrões para os times, esteiras e infraestrutura, design system e IA no desenvolvimento.', W - p * 2, 15);
+  corpo += linhas(desc, p, y, 23, { tam: 15, cor: C.corpo });
+  y += (desc.length - 1) * 23 + 26;
+  corpo += `<line x1="${p}" y1="${y}" x2="${W - p}" y2="${y}" stroke="${C.borda}"/>`;
+  y += 28;
+  corpo += txt(p, y, 'ANTES', { tam: 11, cor: C.suave, mono: true, peso: 700, ls: 2 })
+    + txt(p + 80, y, 'Eco Sistemas · analista de sistemas · 2021', { tam: 13.5, cor: C.corpo })
+    + txt(p + 80, y + 22, 'Randstad Brasil · técnico de infraestrutura · 2015 – 2021', { tam: 13.5, cor: C.corpo });
+  const h = y + 22 + 26;
+  return svg(W, h, 'Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Eco Sistemas, analista de sistemas, em 2021; Randstad Brasil, técnico de infraestrutura, de 2015 a 2021.', moldura(W, h, C.rosa, { brilho: 'tl' }) + cantos(W, h) + corpo);
 }
 
 function cartao({ cor, rotulo, titulo: tit, desc, chips: lista, selo, link, largo }, alturaMin = 0) {
@@ -387,13 +426,13 @@ function cartao({ cor, rotulo, titulo: tit, desc, chips: lista, selo, link, larg
 
 const DESTAQUES = {
   harness: {
-    cor: C.argila, rotulo: 'IA · CLAUDE CODE', titulo: 'Harness de IA', selo: PUBLICADO.harness ? 'PÚBLICO' : 'EM BREVE',
-    desc: 'O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam.',
-    chips: ['Claude Code', 'hooks', 'skills', 'subagentes', 'MCP'], link: PUBLICADO.harness ? 'ver repositório' : undefined,
+    cor: C.argila, rotulo: 'IA · CLAUDE CODE', titulo: 'harness-claude', selo: PUBLICADO.harness ? 'PÚBLICO' : 'EM BREVE',
+    desc: 'O harness de IA com que o Bit evolui hoje, aberto em repositório próprio: AGENTS.md, hooks que viram trava de máquina para erros recorrentes, skills por domínio, subagentes que implementam e revisam e portões de evidência. Node puro, sem dependências.',
+    chips: ['Claude Code', 'hooks', 'skills', 'subagentes', 'Node.js'], link: PUBLICADO.harness ? 'ver repositório' : undefined, largo: true,
   },
   ds: {
-    cor: C.rosa, rotulo: 'FIRJAN · FRONT-END', titulo: 'Design System Firjan', selo: '137 COMPONENTES',
-    desc: 'Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas.',
+    cor: C.rosa, rotulo: 'FRONT-END', titulo: 'Design System Firjan', selo: '137 COMPONENTES',
+    desc: 'Biblioteca de componentes em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas.',
     chips: ['Angular 21', 'Web Components', 'Storybook', 'Figma'],
   },
   studio: {
@@ -403,17 +442,28 @@ const DESTAQUES = {
   },
   alexa: {
     cor: C.violeta, rotulo: 'VOZ · CLAUDE', titulo: 'Alexa com Claude', selo: 'PÚBLICO',
-    desc: 'Skill pessoal da Alexa que conversa com o Claude e vira pedidos de voz em issues do GitHub: pergunta o que falta, lê o resumo e só cria depois do sim.',
+    desc: 'Skill pessoal da Alexa que conversa com o Claude e transforma pedidos de voz em issues do GitHub: pergunta o que falta, lê o resumo e só cria depois do sim.',
     chips: ['Node.js', 'AWS Lambda', 'API da Anthropic', 'OIDC'], link: 'ver repositório',
+  },
+  mcp: {
+    cor: C.menta, rotulo: 'TDC 2025 · MCP', titulo: 'Servidor MCP de WhatsApp', selo: 'PÚBLICO',
+    desc: 'Feito no Q Developer Quest do TDC 2025: dá ao Amazon Q CLI e ao GitHub Copilot uma ferramenta de envio de mensagem, com a API do WhatsApp simulada e testes em Vitest.',
+    chips: ['Node.js', 'MCP SDK', 'stdio', 'Vitest'], link: 'ver repositório',
+  },
+  jogo3d: {
+    cor: C.ceu, rotulo: '2022 · JOGO 3D', titulo: 'ThreeAngGame', selo: 'PÚBLICO',
+    desc: 'Jogo 3D multiplayer no navegador: personagens com física em Ammo.js e animação, avatar customizável e posições sincronizadas por Socket.IO num servidor Node.',
+    chips: ['Angular', 'Three.js', 'Ammo.js', 'Socket.IO'], link: 'ver repositório',
   },
 };
 
 const FIRJAN = [
   { cor: C.violeta, rotulo: 'NÚCLEO · ARQUITETURA', titulo: 'Desenvolvimento avançado', desc: 'Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times.', chips: ['arquitetura', 'code review', 'padrões', 'segurança'] },
   { cor: C.argila, rotulo: 'IA · TIME', titulo: 'IA no time', desc: 'Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA.', chips: ['Claude', 'agentes', 'MCP', 'OCR'] },
-  { cor: C.menta, rotulo: 'GOVERNANÇA', titulo: 'Governança de aplicações', desc: 'Inventário das aplicações de TI e suas integrações, observabilidade e conformidade na esteira.', chips: ['inventário', 'observabilidade', 'conformidade'] },
+  { cor: C.menta, rotulo: 'GOVERNANÇA', titulo: 'Governança de aplicações', desc: 'Inventário das aplicações e integrações de TI, observabilidade e conformidade na esteira.', chips: ['inventário', 'observabilidade', 'conformidade'] },
   { cor: C.ceu, rotulo: 'DEVOPS', titulo: 'Esteiras e infraestrutura', desc: 'Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS.', chips: ['Azure DevOps', 'Drupal', 'Terraform', 'AKS'] },
-  { cor: C.rosa, rotulo: 'SISTEMAS', titulo: 'Sistemas corporativos', desc: 'APIs em Node e .NET 8 com front-ends Angular e Ionic.', chips: ['Node.js', '.NET 8', 'Angular', 'Ionic'], largo: true },
+  { cor: C.violeta, rotulo: 'SISTEMAS', titulo: 'Sistemas corporativos', desc: 'APIs em Node e .NET 8 para os sistemas internos, com front-ends em Angular e Ionic.', chips: ['Node.js', '.NET 8', 'Angular', 'Ionic'] },
+  DESTAQUES.ds,
 ];
 
 function rodape() {
@@ -440,19 +490,20 @@ function rodape() {
 const pecas = {
   header: cabecalho(),
   'title-about': titulo('01', [['Get-Sobre', C.texto]], 'SOBRE', C.ceu),
-  'title-wins': titulo('02', [['Get-Trajetoria', C.texto]], 'TRAJETÓRIA', C.violeta),
-  'title-projects': titulo('03', [['Get-Projetos', C.texto], [' -Destaque', C.suave]], 'PROJETOS', C.ouro),
-  'title-firjan': titulo('04', [['Get-Projetos', C.texto], [' -Empresa ', C.suave], ['Firjan', C.argila]], 'NA FIRJAN', C.rosa),
+  'title-experience': titulo('02', [['Get-Experiencia', C.texto], [' -Empresa ', C.suave], ['Firjan', C.argila]], 'EXPERIÊNCIA', C.rosa),
+  'title-timeline': titulo('03', [['Get-Trajetoria', C.texto], [' -Desde ', C.suave], ['2015', C.argila]], 'TRAJETÓRIA', C.violeta),
+  'title-projects': titulo('04', [['Get-Projetos', C.texto], [' -Pessoais', C.suave]], 'PROJETOS', C.ouro),
   'title-stack': titulo('05', [['Get-Stack', C.texto]], 'TECNOLOGIAS', C.menta),
   'title-stats': titulo('06', [['Get-Atividade', C.texto], [' -Privados', C.suave]], 'ATIVIDADE', C.ceu),
   'title-contact': titulo('07', [['Send-Mensagem', C.texto]], 'CONTATO', C.argila),
   about: sobre(),
-  wins: trajetoria(),
+  'firjan-topo': firjanTopo(),
+  timeline: trajetoria(),
   certs: certificacoes(),
   'project-site': site(),
   'project-bit': bit(),
   'bit-3d': arquitetura(),
-  'bit-sugestoes': sugestoes(),
+  'project-harness': cartao(DESTAQUES.harness),
   footer: rodape(),
 };
 
@@ -468,14 +519,9 @@ function dupla([a, b]) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="img">\n`
     + `<title>${titleDe(a)} | ${titleDe(b)}</title>\n${dentro(a, 0)}${dentro(b, W - 430)}</svg>\n`;
 }
-pecas['projects-duo'] = dupla(par(DESTAQUES.harness, DESTAQUES.ds));
-['a', 'b'].forEach((sufixo, k) => {
+['a', 'b', 'c'].forEach((sufixo, k) => {
   pecas[`firjan-${sufixo}`] = dupla(par(FIRJAN[k * 2], FIRJAN[k * 2 + 1]));
 });
-pecas['firjan-c'] = cartao(FIRJAN[4]);
-pecas['projects-duo-2'] = dupla(par(DESTAQUES.studio, DESTAQUES.alexa));
-
-for (const [nome, conteudo] of Object.entries(pecas)) writeFileSync(join(SAIDA, `${nome}.svg`), conteudo);
 
 const LINKS = {
   site: 'https://diegomello.me',
@@ -485,8 +531,22 @@ const LINKS = {
   harness: 'https://github.com/diegofemello/harness-claude',
   alexa: 'https://github.com/diegofemello/alexa-claude',
   studio: 'https://github.com/diegofemello/bit-studio',
+  mcp: 'https://github.com/diegofemello/mcp-server-whatsapp',
+  jogo3d: 'https://github.com/diegofemello/ThreeAngGame',
   email: 'mailto:diegofemello@hotmail.com',
 };
+
+/** Cards pequenos de projeto, em pares; se sobrar um, ele vai largo. O jogo 3D só entra com PUBLICADO.jogo3d. */
+const PEQUENOS = ['studio', 'alexa', 'mcp', ...(PUBLICADO.jogo3d ? ['jogo3d'] : [])];
+const GRUPOS_PROJETOS = [];
+for (let i = 0; i < PEQUENOS.length; i += 2) {
+  const [a, b] = PEQUENOS.slice(i, i + 2);
+  const nome = b ? `projects-duo-${i / 2 + 1}` : `project-${a}`;
+  pecas[nome] = b ? dupla(par(DESTAQUES[a], DESTAQUES[b])) : cartao({ ...DESTAQUES[a], largo: true });
+  GRUPOS_PROJETOS.push({ nome, chaves: b ? [a, b] : [a] });
+}
+
+for (const [nome, conteudo] of Object.entries(pecas)) writeFileSync(join(SAIDA, `${nome}.svg`), conteudo);
 
 const linkBit = (conteudo) => (PUBLICADO.bit ? `<a href="${LINKS.bit}">${conteudo}</a>` : conteudo);
 const img = (nome, largura = '100%') => `<img src="profile/${nome}.svg" width="${largura}" alt="${titleDe(pecas[nome] ?? `<title>${nome}</title>`)}" />`;
@@ -508,10 +568,19 @@ ${badge('DIEGOMELLO.ME', '0e151b', 'astro', '38bdf8', LINKS.site, 'Portfólio em
   ${img('about')}
 </p>
 
-## ${img('title-wins')}
+## ${img('title-experience')}
 
 <p align="center">
-  ${img('wins')}
+  ${img('firjan-topo')}
+</p>
+${['a', 'b', 'c'].map((s) => `<p align="center">\n  ${img(`firjan-${s}`)}\n</p>`).join('\n')}
+
+<p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
+
+## ${img('title-timeline')}
+
+<p align="center">
+  ${img('timeline')}
 </p>
 <p align="center">
   ${img('certs')}
@@ -533,22 +602,10 @@ ${badge('DIEGOMELLO.ME', '0e151b', 'astro', '38bdf8', LINKS.site, 'Portfólio em
   ${linkBit(img('bit-3d'))}
 </p>
 <p align="center">
-  ${linkBit(img('bit-sugestoes'))}
+  ${PUBLICADO.harness ? `<a href="${LINKS.harness}">${img('project-harness')}</a>` : img('project-harness')}
 </p>
-<p align="center">
-  ${img('projects-duo')}
-</p>
-${PUBLICADO.harness ? `<p align="center"><sub><a href="${LINKS.harness}">Harness de IA: ver o repositório →</a></sub></p>` : ''}
-<p align="center">
-  ${img('projects-duo-2')}
-</p>
-<p align="center"><sub><a href="${LINKS.studio}">BIT Studio: ver o repositório →</a> · <a href="${LINKS.alexa}">Alexa com Claude: ver o repositório →</a></sub></p>
-
-## ${img('title-firjan')}
-
-${['a', 'b', 'c'].map((s) => `<p align="center">\n  ${img(`firjan-${s}`)}\n</p>`).join('\n')}
-
-<p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
+${GRUPOS_PROJETOS.map(({ nome, chaves }) => `<p align="center">\n  ${chaves.length === 1 ? `<a href="${LINKS[chaves[0]]}">${img(nome)}</a>` : img(nome)}\n</p>\n`
+  + `<p align="center"><sub>${chaves.map((c) => `<a href="${LINKS[c]}">${DESTAQUES[c].titulo}: ver o repositório →</a>`).join(' · ')}</sub></p>`).join('\n')}
 
 ## ${img('title-stack')}
 

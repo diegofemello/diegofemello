@@ -11,19 +11,36 @@
 ## <img src="profile/title-about.svg" width="100%" alt="01 / SOBRE" />
 
 <p align="center">
-  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro. Comecei em 2015 no suporte de infraestrutura e hoje sou Tech Lead no núcleo de desenvolvimento avançado da Firjan. AGORA: Tech Lead e dev full stack na Firjan, desde 2021. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e harness de IA com Claude. NAS HORAS VAGAS: O Bit: comunidade no WhatsApp com PWA de jogos. SITE: diegomello.me, portfólio em 3D com chat de IA." />
+  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro, em tecnologia desde 2015. Hoje sou Tech Lead na Firjan, com foco em arquitetura, DevOps e IA. AGORA: Firjan, de analista desenvolvedor a Tech Lead, desde 2021. ANTES: Infraestrutura na Randstad e análise de sistemas na Eco Sistemas. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e harness de IA com Claude. FORMAÇÃO: ADS, pós em Cloud Computing e MBA em Data Science (USP/Esalq). PROJETO PESSOAL: O Bit, comunidade no WhatsApp com PWA de jogos, desde 2022." />
 </p>
 
-## <img src="profile/title-wins.svg" width="100%" alt="02 / TRAJETÓRIA" />
+## <img src="profile/title-experience.svg" width="100%" alt="02 / EXPERIÊNCIA" />
 
 <p align="center">
-  <img src="profile/wins.svg" width="100%" alt="Trajetória: 2015 Infraestrutura, 2018 Graduação em ADS, 2021 Firjan, 2021 Pós em Cloud, 2022 Nasce o Bit, 2023 MBA em Data Science, 2024 Site do Bit" />
+  <img src="profile/firjan-topo.svg" width="100%" alt="Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Eco Sistemas, analista de sistemas, em 2021; Randstad Brasil, técnico de infraestrutura, de 2015 a 2021." />
+</p>
+<p align="center">
+  <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento avançado: Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times. | IA no time: Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA." />
+</p>
+<p align="center">
+  <img src="profile/firjan-b.svg" width="100%" alt="Governança de aplicações: Inventário das aplicações e integrações de TI, observabilidade e conformidade na esteira. | Esteiras e infraestrutura: Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS." />
+</p>
+<p align="center">
+  <img src="profile/firjan-c.svg" width="100%" alt="Sistemas corporativos: APIs em Node e .NET 8 para os sistemas internos, com front-ends em Angular e Ionic. | Design System Firjan: Biblioteca de componentes em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
+</p>
+
+<p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
+
+## <img src="profile/title-timeline.svg" width="100%" alt="03 / TRAJETÓRIA" />
+
+<p align="center">
+  <img src="profile/timeline.svg" width="100%" alt="Trajetória em faixas, de 2015 até hoje. Trabalho: Randstad Brasil, técnico de infraestrutura, nov 2015 – jun 2021; Eco Sistemas, analista de sistemas, mar – jun 2021; Firjan, de analista desenvolvedor a Tech Lead, desde jul 2021, atual. Formação: Graduação em ADS, Análise e Desenvolvimento de Sistemas · Estácio, 2015 – 2018; Pós em Cloud Computing, Arquitetura e Projetos · Estácio, 2020 – 2021; MBA em Data Science e Analytics, USP/Esalq, 2021 – 2023. Projetos: Bit, bot no WhatsApp, site em 2024, Discord em 2026, desde 2022, atual; harness-claude, harness de IA, código público, desde 2026, atual; diegomello.me, este portfólio, desde dez 2026, atual." />
 </p>
 <p align="center">
   <img src="profile/certs.svg" width="100%" alt="Certificações: Azure Fundamentals, ITIL 4 Foundation, Scrum Foundation Professional, Claude 101, Web Designer Developer" />
 </p>
 
-## <img src="profile/title-projects.svg" width="100%" alt="03 / PROJETOS" />
+## <img src="profile/title-projects.svg" width="100%" alt="04 / PROJETOS" />
 
 <p align="center">
   <a href="https://diegomello.me"><img src="profile/project-site.svg" width="100%" alt="diegomello.me: portfólio interativo em 3D com chat de IA, em português e inglês, feito em Astro, Three.js e TypeScript. Primeira tela de até 100 KB, JavaScript inicial de até 30 KB, versão estática sem WebGL e deploy no Azure Static Web Apps a cada push." /></a>
@@ -33,36 +50,22 @@
 </p>
 <p align="center"><sub>Capturas do site publicado: abertura, capítulo do Bit, mergulho da órbita ao Rio e a sala. <a href="https://diegomello.me">Abrir diegomello.me →</a></sub></p>
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia, 324 mil itens colecionados, mais de mil usuários ativos, 410 comandos, 49 grupos, 6 mil commits." /></a>
+  <a href="https://github.com/diegofemello/bit"><img src="profile/project-bit.svg" width="100%" alt="Bit, projeto pessoal no ar desde 2022: comunidade no WhatsApp com PWA de jogos. 1 milhão de lançamentos na economia virtual, 324 mil itens na coleção, mais de mil usuários ativos, 4.413 sugestões da comunidade, 410 comandos no ar e 49 grupos." /></a>
 </p>
 <p align="center">
   <a href="https://github.com/diegofemello/bit"><img src="profile/bit-3d.svg" width="100%" alt="Arquitetura do Bit em 3D: WhatsApp e Discord entram pelo gateway, que entrega cada mensagem direto à API NestJS. A API usa MongoDB, pede imagens ao serviço de media, atualiza o PWA ao vivo e manda as respostas de volta ao gateway por filas do RabbitMQ." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/diegofemello/bit"><img src="profile/bit-sugestoes.svg" width="100%" alt="Sugestões do Bit: a comunidade sugere pelo grupo ou pelo site, a IA avalia e acha duplicatas, as viáveis são priorizadas, o workflow de agentes entrega e o autor é avisado. 4.288 sugestões recebidas, 2.294 avaliadas por IA, 1.330 viraram correção e 740 viraram novidade, desde junho de 2025." /></a>
+  <a href="https://github.com/diegofemello/harness-claude"><img src="profile/project-harness.svg" width="100%" alt="harness-claude: O harness de IA com que o Bit evolui hoje, aberto em repositório próprio: AGENTS.md, hooks que viram trava de máquina para erros recorrentes, skills por domínio, subagentes que implementam e revisam e portões de evidência. Node puro, sem dependências." /></a>
 </p>
 <p align="center">
-  <img src="profile/projects-duo.svg" width="100%" alt="Harness de IA: O workflow de agentes com que o Bit evolui hoje: AGENTS.md, hooks que bloqueiam erros recorrentes, skills por domínio e subagentes que implementam e revisam. | Design System Firjan: Biblioteca de componentes da Firjan em atomic design, com tokens do Figma, 685 histórias no Storybook e módulos de dashboard e de editor de páginas." />
-</p>
-<p align="center"><sub><a href="https://github.com/diegofemello/harness-claude">Harness de IA: ver o repositório →</a></sub></p>
-<p align="center">
-  <img src="profile/projects-duo-2.svg" width="100%" alt="BIT Studio: Rig 2D do mascote do Bit num SVG: deformação por malha, poses, expressões e exportação para Lottie, com testes visuais no Chrome. | Alexa com Claude: Skill pessoal da Alexa que conversa com o Claude e vira pedidos de voz em issues do GitHub: pergunta o que falta, lê o resumo e só cria depois do sim." />
+  <img src="profile/projects-duo-1.svg" width="100%" alt="BIT Studio: Rig 2D do mascote do Bit num SVG: deformação por malha, poses, expressões e exportação para Lottie, com testes visuais no Chrome. | Alexa com Claude: Skill pessoal da Alexa que conversa com o Claude e transforma pedidos de voz em issues do GitHub: pergunta o que falta, lê o resumo e só cria depois do sim." />
 </p>
 <p align="center"><sub><a href="https://github.com/diegofemello/bit-studio">BIT Studio: ver o repositório →</a> · <a href="https://github.com/diegofemello/alexa-claude">Alexa com Claude: ver o repositório →</a></sub></p>
-
-## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
-
 <p align="center">
-  <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento avançado: Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times. | IA no time: Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA." />
+  <a href="https://github.com/diegofemello/mcp-server-whatsapp"><img src="profile/project-mcp.svg" width="100%" alt="Servidor MCP de WhatsApp: Feito no Q Developer Quest do TDC 2025: dá ao Amazon Q CLI e ao GitHub Copilot uma ferramenta de envio de mensagem, com a API do WhatsApp simulada e testes em Vitest." /></a>
 </p>
-<p align="center">
-  <img src="profile/firjan-b.svg" width="100%" alt="Governança de aplicações: Inventário das aplicações de TI e suas integrações, observabilidade e conformidade na esteira. | Esteiras e infraestrutura: Azure DevOps, esteiras dos portais em Drupal, Terraform e Kubernetes no AKS." />
-</p>
-<p align="center">
-  <img src="profile/firjan-c.svg" width="100%" alt="Sistemas corporativos: APIs em Node e .NET 8 com front-ends Angular e Ionic." />
-</p>
-
-<p align="center"><sub>Sistemas internos da Firjan: o código é privado.</sub></p>
+<p align="center"><sub><a href="https://github.com/diegofemello/mcp-server-whatsapp">Servidor MCP de WhatsApp: ver o repositório →</a></sub></p>
 
 ## <img src="profile/title-stack.svg" width="100%" alt="05 / TECNOLOGIAS" />
 
