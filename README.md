@@ -63,9 +63,9 @@
 </p>
 <p align="center"><sub><a href="https://github.com/diegofemello/bit-studio">BIT Studio: ver o repositório →</a> · <a href="https://github.com/diegofemello/alexa-claude">Alexa com Claude: ver o repositório →</a></sub></p>
 <p align="center">
-  <a href="https://github.com/diegofemello/mcp-server-whatsapp"><img src="profile/project-mcp.svg" width="100%" alt="Servidor MCP de WhatsApp: Feito no Q Developer Quest do TDC 2025: dá ao Amazon Q CLI e ao GitHub Copilot uma ferramenta de envio de mensagem, com a API do WhatsApp simulada e testes em Vitest." /></a>
+  <img src="profile/projects-duo-2.svg" width="100%" alt="Servidor MCP de WhatsApp: Feito no Q Developer Quest do TDC 2025: dá ao Amazon Q CLI e ao GitHub Copilot uma ferramenta de envio de mensagem, com a API do WhatsApp simulada e testes em Vitest. | ThreeAngGame: Jogo 3D multiplayer no navegador: personagens com física em Ammo.js e animação, avatar customizável e posições sincronizadas por Socket.IO num servidor Node." />
 </p>
-<p align="center"><sub><a href="https://github.com/diegofemello/mcp-server-whatsapp">Servidor MCP de WhatsApp: ver o repositório →</a></sub></p>
+<p align="center"><sub><a href="https://github.com/diegofemello/mcp-server-whatsapp">Servidor MCP de WhatsApp: ver o repositório →</a> · <a href="https://github.com/diegofemello/ThreeAngGame">ThreeAngGame: ver o repositório →</a></sub></p>
 
 ## <img src="profile/title-stack.svg" width="100%" alt="05 / TECNOLOGIAS" />
 
