@@ -46,8 +46,9 @@
 </p>
 <p align="center"><sub><a href="https://github.com/diegofemello/harness-claude">Harness de IA: ver o repositório →</a></sub></p>
 <p align="center">
-  <a href="https://github.com/diegofemello/alexa-claude"><img src="profile/project-alexa.svg" width="100%" alt="Alexa com Claude: Skill pessoal da Alexa que conversa com o Claude e transforma pedidos de voz em issues do GitHub: faz as perguntas que faltam, lê o resumo em voz alta e só cria a issue depois do sim." /></a>
+  <img src="profile/projects-duo-2.svg" width="100%" alt="BIT Studio: Rig 2D do mascote do Bit num SVG: deformação por malha, poses, expressões e exportação para Lottie, com testes visuais no Chrome. | Alexa com Claude: Skill pessoal da Alexa que conversa com o Claude e vira pedidos de voz em issues do GitHub: pergunta o que falta, lê o resumo e só cria depois do sim." />
 </p>
+<p align="center"><sub><a href="https://github.com/diegofemello/bit-studio">BIT Studio: ver o repositório →</a> · <a href="https://github.com/diegofemello/alexa-claude">Alexa com Claude: ver o repositório →</a></sub></p>
 
 ## <img src="profile/title-firjan.svg" width="100%" alt="04 / NA FIRJAN" />
 
