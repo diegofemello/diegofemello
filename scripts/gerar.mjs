@@ -111,7 +111,7 @@ function sobre() {
   const intro = quebrar('Desenvolvedor full stack no Rio de Janeiro, em tecnologia desde 2015. Hoje sou Tech Lead na Firjan, com foco em arquitetura, DevOps e IA.', 540, 18);
   const itens = [
     ['AGORA', C.ceu, 'Firjan, de analista desenvolvedor a Tech Lead, desde 2021'],
-    ['ANTES', C.menta, 'Infraestrutura na Randstad e análise de sistemas na Eco Sistemas'],
+    ['ANTES', C.menta, 'Técnico de infraestrutura na Randstad Brasil, de 2015 a 2021'],
     ['CONSTRÓI', C.violeta, 'Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic'],
     ['ENTREGA', C.ceu, 'Esteiras no Azure DevOps, Terraform e Kubernetes no AKS'],
     ['CRIOU', C.rosa, 'O design system da Firjan, do Figma ao Storybook'],
@@ -397,10 +397,9 @@ function firjanTopo() {
   corpo += `<line x1="${p}" y1="${y}" x2="${W - p}" y2="${y}" stroke="${C.borda}"/>`;
   y += 28;
   corpo += txt(p, y, 'ANTES', { tam: 11, cor: C.suave, mono: true, peso: 700, ls: 2 })
-    + txt(p + 80, y, 'Eco Sistemas · analista de sistemas · 2021', { tam: 13.5, cor: C.corpo })
-    + txt(p + 80, y + 22, 'Randstad Brasil · técnico de infraestrutura · 2015 – 2021', { tam: 13.5, cor: C.corpo });
-  const h = y + 22 + 26;
-  return svg(W, h, 'Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Eco Sistemas, analista de sistemas, em 2021; Randstad Brasil, técnico de infraestrutura, de 2015 a 2021.', moldura(W, h, C.rosa, { brilho: 'tl' }) + cantos(W, h) + corpo);
+    + txt(p + 80, y, 'Randstad Brasil · técnico de infraestrutura · 2015 – 2021', { tam: 13.5, cor: C.corpo });
+  const h = y + 26;
+  return svg(W, h, 'Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Randstad Brasil, técnico de infraestrutura, de 2015 a 2021.', moldura(W, h, C.rosa, { brilho: 'tl' }) + cantos(W, h) + corpo);
 }
 
 function cartao({ cor, rotulo, titulo: tit, desc, chips: lista, selo, link, largo }, alturaMin = 0) {

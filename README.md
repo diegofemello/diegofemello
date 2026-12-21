@@ -11,13 +11,13 @@
 ## <img src="profile/title-about.svg" width="100%" alt="01 / SOBRE" />
 
 <p align="center">
-  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro, em tecnologia desde 2015. Hoje sou Tech Lead na Firjan, com foco em arquitetura, DevOps e IA. AGORA: Firjan, de analista desenvolvedor a Tech Lead, desde 2021. ANTES: Infraestrutura na Randstad e análise de sistemas na Eco Sistemas. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e harness de IA com Claude. FORMAÇÃO: ADS, pós em Cloud Computing e MBA em Data Science (USP/Esalq). PROJETO PESSOAL: O Bit, comunidade no WhatsApp com PWA de jogos, desde 2022." />
+  <img src="profile/about.svg" width="100%" alt="Sobre: Desenvolvedor full stack no Rio de Janeiro, em tecnologia desde 2015. Hoje sou Tech Lead na Firjan, com foco em arquitetura, DevOps e IA. AGORA: Firjan, de analista desenvolvedor a Tech Lead, desde 2021. ANTES: Técnico de infraestrutura na Randstad Brasil, de 2015 a 2021. CONSTRÓI: Microsserviços em Node/NestJS e .NET 8, front em Angular e Ionic. ENTREGA: Esteiras no Azure DevOps, Terraform e Kubernetes no AKS. CRIOU: O design system da Firjan, do Figma ao Storybook. IA: Agentes, servidores MCP e harness de IA com Claude. FORMAÇÃO: ADS, pós em Cloud Computing e MBA em Data Science (USP/Esalq). PROJETO PESSOAL: O Bit, comunidade no WhatsApp com PWA de jogos, desde 2022." />
 </p>
 
 ## <img src="profile/title-experience.svg" width="100%" alt="02 / EXPERIÊNCIA" />
 
 <p align="center">
-  <img src="profile/firjan-topo.svg" width="100%" alt="Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Eco Sistemas, analista de sistemas, em 2021; Randstad Brasil, técnico de infraestrutura, de 2015 a 2021." />
+  <img src="profile/firjan-topo.svg" width="100%" alt="Firjan, no Rio de Janeiro, desde julho de 2021, atual: de analista desenvolvedor a Tech Lead no núcleo de desenvolvimento avançado. Antes: Randstad Brasil, técnico de infraestrutura, de 2015 a 2021." />
 </p>
 <p align="center">
   <img src="profile/firjan-a.svg" width="100%" alt="Desenvolvimento avançado: Diretrizes de arquitetura, design, qualidade e segurança, code review e padrões para os times. | IA no time: Claude no desenvolvimento, agentes e servidores MCP, OCR de documentos e harness de IA." />
